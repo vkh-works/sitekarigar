@@ -1,0 +1,43 @@
+---
+import { getSite } from "../lib/client";
+import { ui } from "../i18n/ui";
+import Tri from "./Tri.astro";
+
+const site = getSite();
+const year = new Date().getFullYear();
+---
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-word"><Tri en={site.shortName.en} mr={site.shortName.mr} hi={site.shortName.hi} /></p>
+      <p><Tri en={site.i18n.en.footerBlurb} mr={site.i18n.mr.footerBlurb} hi={site.i18n.hi.footerBlurb} /></p>
+    </div>
+    <address>
+      {site.i18n.en.addressLines.map((_, index) => (
+        <span>
+          <Tri
+            en={site.i18n.en.addressLines[index]}
+            mr={site.i18n.mr.addressLines[index]}
+            hi={site.i18n.hi.addressLines[index]}
+          />
+        </span>
+      ))}
+      <a href={`tel:${site.contact.phoneE164}`}>{site.contact.phoneDisplay}</a>
+      {site.contact.email && <a href={`mailto:${site.contact.email}`}>{site.contact.email}</a>}
+      {site.contact.instagramUrl && (
+        <a href={site.contact.instagramUrl} rel="noopener noreferrer">{site.contact.instagram}</a>
+      )}
+    </address>
+  </div>
+  <div class="wrap footer-legal">
+    <p>© {year} <Tri en={site.i18n.en.name} mr={site.i18n.mr.name} hi={site.i18n.hi.name} />. <Tri en={ui.en.copyright} mr={ui.mr.copyright} hi={ui.hi.copyright} /></p>
+    <p class="credits">
+      <Tri en={ui.en.photosBy} mr={ui.mr.photosBy} hi={ui.hi.photosBy} />
+      {site.photoCredits.map((credit) => (
+        <a href={credit.sourceUrl} rel="noopener noreferrer">{credit.label} · {credit.author}, {credit.source}</a>
+      ))}
+    </p>
+    {site.demo && <p class="demo-note"><Tri en={ui.en.demo} mr={ui.mr.demo} hi={ui.hi.demo} /></p>}
+    <p class="built"><Tri en={ui.en.built} mr={ui.mr.built} hi={ui.hi.built} /></p>
+  </div>
+</footer>

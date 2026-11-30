@@ -1,0 +1,43 @@
+---
+import { getSite } from "../lib/client";
+import Tri from "./Tri.astro";
+
+const site = getSite();
+---
+<section class="section location" id="visit">
+  <div class="wrap loc-grid">
+    <div class="reveal">
+      <p class="kicker" aria-hidden="true">06</p>
+      <h2><Tri en={site.i18n.en.locationTitle} mr={site.i18n.mr.locationTitle} hi={site.i18n.hi.locationTitle} /></h2>
+      <address>
+        {site.i18n.en.addressLines.map((_, index) => (
+          <span>
+            <Tri
+              en={site.i18n.en.addressLines[index]}
+              mr={site.i18n.mr.addressLines[index]}
+              hi={site.i18n.hi.addressLines[index]}
+            />
+          </span>
+        ))}
+      </address>
+      <p><Tri en={site.i18n.en.locationNote} mr={site.i18n.mr.locationNote} hi={site.i18n.hi.locationNote} /></p>
+      <p>
+        <a class="btn btn-solid" href={site.contact.directionsUrl} rel="noopener noreferrer">
+          <Tri en={site.i18n.en.directionsLabel} mr={site.i18n.mr.directionsLabel} hi={site.i18n.hi.directionsLabel} />
+        </a>
+      </p>
+    </div>
+    <div class="map" data-map>
+      <iframe
+        data-src={site.computed.mapsEmbed}
+        title={site.i18n.en.mapTitle}
+        data-title-en={site.i18n.en.mapTitle}
+        data-title-mr={site.i18n.mr.mapTitle}
+        data-title-hi={site.i18n.hi.mapTitle}
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+      ></iframe>
+      <p class="map-fallback"><Tri en={site.i18n.en.mapTitle} mr={site.i18n.mr.mapTitle} hi={site.i18n.hi.mapTitle} /></p>
+    </div>
+  </div>
+</section>

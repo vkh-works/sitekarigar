@@ -1,0 +1,169 @@
+---
+import { ui } from "../i18n/ui";
+import { getSite } from "../lib/client";
+import { buildSchema } from "../lib/schema.mjs";
+import { themes } from "../lib/themes.mjs";
+import Footer from "../components/Footer.astro";
+import Header from "../components/Header.astro";
+import MobileBar from "../components/MobileBar.astro";
+import Tri from "../components/Tri.astro";
+import "../styles/global.css";
+
+const site = getSite();
+const theme = themes[site.type];
+const header = site.header || theme.header;
+const indexable = site.indexable !== false && !site.pitch;
+const og = new URL(site.media.og, site.url).href;
+const schema = buildSchema(site);
+const formKey = site.form.accessKey;
+const payload = {
+  hours: site.hours || [],
+  form: {
+    provider: site.form.provider,
+    key: formKey,
+    demo: !formKey || formKey === "DEMO" || formKey.startsWith("REPLACE"),
+  },
+  phrases: {
+    en: pick(ui.en),
+    mr: pick(ui.mr),
+    hi: pick(ui.hi),
+  },
+  dayOn: { en: ui.en.dayOn, mr: ui.mr.dayOn, hi: ui.hi.dayOn },
+};
+
+function pick(bag: (typeof ui)["en"]) {
+  return {
+    open: bag.open,
+    closed: bag.closed,
+    closedToday: bag.closedToday,
+    closedTomorrow: bag.closedTomorrow,
+    closedDay: bag.closedDay,
+    formDemo: bag.formDemo,
+    formSending: bag.formSending,
+    formSuccess: bag.formSuccess,
+    formError: bag.formError,
+  };
+}
+
+if (site.type === "banquet" || site.type === "salon") {
+  await import("@fontsource/outfit/latin-400.css");
+  await import("@fontsource/outfit/latin-500.css");
+  await import("@fontsource/outfit/latin-600.css");
+}
+if (site.type === "banquet") {
+  await import("@fontsource/cormorant-garamond/latin-500.css");
+  await import("@fontsource/cormorant-garamond/latin-600.css");
+}
+if (site.type === "restaurant") {
+  await import("@fontsource/fraunces/latin-500.css");
+  await import("@fontsource/fraunces/latin-500-italic.css");
+  await import("@fontsource/fraunces/latin-600.css");
+  await import("@fontsource/figtree/latin-400.css");
+  await import("@fontsource/figtree/latin-500.css");
+  await import("@fontsource/figtree/latin-600.css");
+}
+if (site.type === "hotel") {
+  await import("@fontsource/newsreader/latin-500.css");
+  await import("@fontsource/newsreader/latin-600.css");
+  await import("@fontsource/nunito-sans/latin-400.css");
+  await import("@fontsource/nunito-sans/latin-600.css");
+}
+if (site.type === "clinic") {
+  await import("@fontsource/source-serif-4/latin-500.css");
+  await import("@fontsource/source-serif-4/latin-600.css");
+  await import("@fontsource/source-sans-3/latin-400.css");
+  await import("@fontsource/source-sans-3/latin-600.css");
+}
+if (site.type === "salon") {
+  await import("@fontsource/bodoni-moda/latin-500.css");
+  await import("@fontsource/bodoni-moda/latin-500-italic.css");
+  await import("@fontsource/bodoni-moda/latin-600.css");
+}
+await import("@fontsource/mukta/devanagari-400.css");
+await import("@fontsource/mukta/devanagari-600.css");
+await import("@fontsource/mukta/latin-400.css");
+await import("@fontsource/tiro-devanagari-hindi/devanagari-400.css");
+await import("@fontsource/tiro-devanagari-hindi/latin-400.css");
+---
+<!doctype html>
+<html
+  lang="en"
+  data-lang="en"
+  data-title-en={site.seo.title.en}
+  data-title-mr={site.seo.title.mr}
+  data-title-hi={site.seo.title.hi}
+>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{site.seo.title.en}</title>
+    <meta name="description" content={site.seo.description} />
+    {indexable ? <meta name="robots" content="index, follow" /> : <meta name="robots" content="noindex" />}
+    <link rel="canonical" href={site.url} />
+    <meta name="theme-color" content={theme.themeColor} />
+    <link rel="icon" href={site.media.favicon} type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={site.seo.title.en} />
+    <meta property="og:description" content={site.seo.description} />
+    <meta property="og:url" content={site.url} />
+    <meta property="og:image" content={og} />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:locale:alternate" content="mr_IN" />
+    <meta property="og:locale:alternate" content="hi_IN" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={site.seo.title.en} />
+    <meta name="twitter:description" content={site.seo.description} />
+    <meta name="twitter:image" content={og} />
+    <link rel="preload" as="image" href={site.media.hero.sm} media="(max-width: 800px)" />
+    <link rel="preload" as="image" href={site.media.hero.src} media="(min-width: 801px)" />
+    <style is:inline>
+      .t[lang="mr"], .t[lang="hi"] { display: none; }
+      html[data-lang="mr"] .t[lang="en"], html[data-lang="mr"] .t[lang="hi"] { display: none; }
+      html[data-lang="mr"] .t[lang="mr"] { display: inline; }
+      html[data-lang="hi"] .t[lang="en"], html[data-lang="hi"] .t[lang="mr"] { display: none; }
+      html[data-lang="hi"] .t[lang="hi"] { display: inline; }
+    </style>
+    <script is:inline>
+      (function () {
+        document.documentElement.classList.add("js");
+        try {
+          var stored = localStorage.getItem("sk-lang");
+          if (stored === "mr" || stored === "hi" || stored === "en") {
+            document.documentElement.dataset.lang = stored;
+            document.documentElement.lang = stored;
+            if (stored !== "en") {
+              var title = document.documentElement.getAttribute("data-title-" + stored);
+              if (title) document.title = title;
+            }
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <script type="application/ld+json" set:html={JSON.stringify(schema).replaceAll("<", "\\u003c")} />
+  </head>
+  <body class={`theme-${site.type} header-${header} ${site.pitch ? "has-pitch" : ""}`}>
+    <a class="skip" href="#main"><Tri en={ui.en.skip} mr={ui.mr.skip} hi={ui.hi.skip} /></a>
+    {site.pitch && (
+      <p class="pitch-badge"><Tri en={ui.en.pitch} mr={ui.mr.pitch} hi={ui.hi.pitch} /></p>
+    )}
+    <Header />
+    <main id="main">
+      <slot />
+    </main>
+    <Footer />
+    <MobileBar />
+    <dialog id="lightbox" aria-labelledby="lb-title">
+      <div class="lb-bar">
+        <button type="button" data-lb="prev"><Tri en={ui.en.prev} mr={ui.mr.prev} hi={ui.hi.prev} /></button>
+        <button type="button" data-lb="close" autofocus><Tri en={ui.en.close} mr={ui.mr.close} hi={ui.hi.close} /></button>
+        <button type="button" data-lb="next"><Tri en={ui.en.next} mr={ui.mr.next} hi={ui.hi.next} /></button>
+      </div>
+      <img alt="" />
+      <p id="lb-title" class="sr-only"><Tri en={ui.en.photo} mr={ui.mr.photo} hi={ui.hi.photo} /></p>
+    </dialog>
+    <script id="sk-data" type="application/json" set:html={JSON.stringify(payload)} />
+    <script>
+      import "../scripts/main.ts";
+    </script>
+  </body>
+</html>

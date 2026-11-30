@@ -1,0 +1,65 @@
+---
+import { getSite } from "../lib/client";
+import { ui } from "../i18n/ui";
+import Tri from "./Tri.astro";
+
+const site = getSite();
+const count = site.rating ? new Intl.NumberFormat("en-IN").format(site.rating.count) : "";
+const starLabel = (n: number) => ({
+  en: ui.en.stars.replace("{n}", String(n)),
+  mr: ui.mr.stars.replace("{n}", String(n)),
+  hi: ui.hi.stars.replace("{n}", String(n)),
+});
+---
+{(site.rating || site.reviews.length > 0) && (
+  <section class="section reviews" id="reviews">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <p class="kicker" aria-hidden="true">04</p>
+        <h2><Tri en={site.i18n.en.reviewsTitle} mr={site.i18n.mr.reviewsTitle} hi={site.i18n.hi.reviewsTitle} /></h2>
+        <p class="intro"><Tri en={site.i18n.en.reviewsIntro} mr={site.i18n.mr.reviewsIntro} hi={site.i18n.hi.reviewsIntro} /></p>
+      </header>
+      {site.rating && (
+        <p class="rating-fact reveal">
+          <strong>{site.rating.value.toFixed(1)}</strong>
+          <span>
+            <Tri
+              en={`${count} Google reviews`}
+              mr={`${count} Google रिव्ह्यू`}
+              hi={`${count} Google रिव्यू`}
+            />
+          </span>
+          <a class="text-link" href={site.contact.reviewsUrl} rel="noopener noreferrer">
+            <Tri en={ui.en.ratingLink} mr={ui.mr.ratingLink} hi={ui.hi.ratingLink} />
+          </a>
+        </p>
+      )}
+      {site.reviews.length > 0 && (
+        <ol class="review-list">
+          {site.reviews.map((review) => (
+            <li class="reveal">
+              <blockquote>
+                <p class="stars" role="img">
+                  <span aria-hidden="true">{"★".repeat(review.stars)}{"☆".repeat(5 - review.stars)}</span>
+                  <span class="sr-only"><Tri {...starLabel(review.stars)} /></span>
+                </p>
+                <p><Tri en={review.en.quote} mr={review.mr.quote} hi={review.hi.quote} /></p>
+                <footer class="who">
+                  <cite><Tri en={review.en.author} mr={review.mr.author} hi={review.hi.author} /></cite>
+                  <span><Tri en={review.en.meta} mr={review.mr.meta} hi={review.hi.meta} /></span>
+                </footer>
+              </blockquote>
+            </li>
+          ))}
+        </ol>
+      )}
+      {!site.rating && (
+        <p>
+          <a class="text-link" href={site.contact.reviewsUrl} rel="noopener noreferrer">
+            <Tri en={ui.en.seeReviews} mr={ui.mr.seeReviews} hi={ui.hi.seeReviews} />
+          </a>
+        </p>
+      )}
+    </div>
+  </section>
+)}

@@ -1,0 +1,259 @@
+{
+  "slug": "deena-villa",
+  "type": "hotel",
+  "pitch": true,
+  "indexable": false,
+  "hero": "overlay",
+  "header": "overlay",
+  "url": "https://deena-villa.example.com",
+  "monogram": "DV",
+  "shortName": { "en": "Deena Villa", "mr": "दीना व्हिला", "hi": "दीना विला" },
+  "form": { "provider": "web3forms", "accessKey": "DEMO" },
+  "rating": { "value": 4.8, "count": 241 },
+  "contact": {
+    "phoneE164": "+919833903222",
+    "phoneDisplay": "+91 98339 03222",
+    "whatsapp": "919833903222",
+    "email": "deenavillalonavala@gmail.com",
+    "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=18.7623123,73.4074660",
+    "reviewsUrl": "https://www.google.com/maps/search/?api=1&query=Deena%20Villa%20Tungarli%20Lonavala",
+    "address": {
+      "street": "Survey-82, Plot 1, behind Narayani Dham Temple, Parsi Colony",
+      "locality": "Tungarli, Maval",
+      "city": "Lonavala",
+      "region": "Maharashtra",
+      "postalCode": "410403",
+      "country": "IN",
+      "lat": 18.7623123,
+      "lng": 73.407466
+    }
+  },
+  "seo": {
+    "title": {
+      "en": "Deena Villa · Private villa in Tungarli, Lonavala",
+      "mr": "दीना व्हिला · तुंगार्ली, लोणावळा येथील खाजगी व्हिला",
+      "hi": "दीना विला · तुंगार्ली, लोनावला का प्राइवेट विला"
+    },
+    "description": "Private villa in Tungarli, Lonavala. Temperature-controlled pool, garden projector, full kitchen, family and group stays. Demo preview by SiteKarigar."
+  },
+  "schema": { "type": "VacationRental" },
+  "images": {
+    "hero": {
+      "file": "hero.jpg",
+      "en": "Stock photo of a private house and pool. Not Deena Villa.",
+      "mr": "खाजगी घर आणि पूलचा स्टॉक फोटो. ही दीना व्हिला नाही.",
+      "hi": "एक निजी घर और पूल की स्टॉक तस्वीर। यह दीना विला नहीं है।"
+    },
+    "about": {
+      "file": "about.jpg",
+      "en": "Stock photo of a house with a garden at dusk. Not Deena Villa.",
+      "mr": "संध्याकाळी बागेसह घराचा स्टॉक फोटो. ही दीना व्हिला नाही.",
+      "hi": "शाम को बगीचे वाले घर की स्टॉक तस्वीर। यह दीना विला नहीं है।"
+    },
+    "break": {
+      "file": "break.jpg",
+      "en": "Stock photo of an open living room and kitchen.",
+      "mr": "खुल्या बैठकीच्या खोलीचा आणि स्वयंपाकघराचा स्टॉक फोटो.",
+      "hi": "खुले बैठक कक्ष और रसोई की स्टॉक तस्वीर।"
+    },
+    "gallery": [
+      {
+        "file": "g1.jpg",
+        "en": "Stock photo of a full kitchen.",
+        "mr": "पूर्ण स्वयंपाकघराचा स्टॉक फोटो.",
+        "hi": "पूरी रसोई की स्टॉक तस्वीर।"
+      },
+      {
+        "file": "g2.jpg",
+        "en": "Stock photo of a villa pool.",
+        "mr": "व्हिला पूलचा स्टॉक फोटो.",
+        "hi": "विला पूल की स्टॉक तस्वीर।"
+      },
+      {
+        "file": "g3.jpg",
+        "en": "Stock photo of a house exterior.",
+        "mr": "घराच्या बाहेरील भागाचा स्टॉक फोटो.",
+        "hi": "घर के बाहरी हिस्से की स्टॉक तस्वीर।"
+      }
+    ]
+  },
+  "photoCredits": [
+    { "author": "Unsplash contributor", "source": "Unsplash", "sourceUrl": "https://images.unsplash.com/photo-1613490493576-7fde63acd811", "label": "House and pool" },
+    { "author": "Unsplash contributor", "source": "Unsplash", "sourceUrl": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c", "label": "House at dusk" },
+    { "author": "Unsplash contributor", "source": "Unsplash", "sourceUrl": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c", "label": "Living room" },
+    { "author": "Unsplash contributor", "source": "Unsplash", "sourceUrl": "https://images.unsplash.com/photo-1556911220-bff31c812dba", "label": "Kitchen" },
+    { "author": "Unsplash contributor", "source": "Unsplash", "sourceUrl": "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf", "label": "Villa pool" },
+    { "author": "Unsplash contributor", "source": "Unsplash", "sourceUrl": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9", "label": "House exterior" }
+  ],
+  "facts": [
+    { "value": "4.8", "en": "Google rating", "mr": "Google रेटिंग", "hi": "Google रेटिंग" },
+    { "value": "241", "en": "Google reviews", "mr": "Google रिव्ह्यू", "hi": "Google रिव्यू" },
+    { "value": "Pool", "en": "temperature-controlled", "mr": "तापमान नियंत्रित", "hi": "तापमान नियंत्रित" }
+  ],
+  "points": [
+    {
+      "en": { "title": "Temperature-controlled pool", "text": "The villa has a pool with temperature control." },
+      "mr": { "title": "तापमान नियंत्रित पूल", "text": "व्हिलामध्ये तापमान नियंत्रण असलेला पूल आहे." },
+      "hi": { "title": "तापमान नियंत्रित पूल", "text": "विला में तापमान नियंत्रण वाला पूल है।" }
+    },
+    {
+      "en": { "title": "Garden projector", "text": "A garden projector is set up as an outdoor cinema." },
+      "mr": { "title": "बागेतील प्रोजेक्टर", "text": "बागेत प्रोजेक्टर आहे, बाहेरचा सिनेमा म्हणून." },
+      "hi": { "title": "बगीचे का प्रोजेक्टर", "text": "बगीचे में प्रोजेक्टर है, आउटडोर सिनेमा के लिए।" }
+    },
+    {
+      "en": { "title": "Full kitchen", "text": "The stay includes a full kitchen." },
+      "mr": { "title": "पूर्ण स्वयंपाकघर", "text": "मुक्कामात पूर्ण स्वयंपाकघर आहे." },
+      "hi": { "title": "पूरी रसोई", "text": "ठहराव में पूरी रसोई है।" }
+    }
+  ],
+  "categories": [
+    {
+      "en": { "title": "The stay" },
+      "mr": { "title": "मुक्काम" },
+      "hi": { "title": "ठहराव" },
+      "items": [
+        {
+          "en": { "name": "Private villa", "detail": "A private villa in Tungarli, Lonavala.", "price": "", "unit": "" },
+          "mr": { "name": "खाजगी व्हिला", "detail": "तुंगार्ली, लोणावळा येथील खाजगी व्हिला.", "price": "", "unit": "" },
+          "hi": { "name": "प्राइवेट विला", "detail": "तुंगार्ली, लोनावला में एक प्राइवेट विला।", "price": "", "unit": "" }
+        },
+        {
+          "en": { "name": "Families and groups", "detail": "The villa takes family stays and group stays.", "price": "", "unit": "" },
+          "mr": { "name": "कुटुंबे आणि गट", "detail": "व्हिला कुटुंब आणि गट मुक्कामासाठी आहे.", "price": "", "unit": "" },
+          "hi": { "name": "परिवार और समूह", "detail": "विला परिवार और समूह के ठहराव के लिए है।", "price": "", "unit": "" }
+        },
+        {
+          "en": { "name": "Full kitchen", "detail": "A full kitchen is part of the villa.", "price": "", "unit": "" },
+          "mr": { "name": "पूर्ण स्वयंपाकघर", "detail": "पूर्ण स्वयंपाकघर व्हिलाचा भाग आहे.", "price": "", "unit": "" },
+          "hi": { "name": "पूरी रसोई", "detail": "पूरी रसोई विला का हिस्सा है।", "price": "", "unit": "" }
+        }
+      ]
+    }
+  ],
+  "reviews": [],
+  "extras": {
+    "en": {
+      "title": "Around this address",
+      "intro": "Public places named from the address. No travel times and no tours are claimed.",
+      "items": [
+        { "title": "Narayani Dham Temple", "text": "The villa address is behind Narayani Dham Temple." },
+        { "title": "Tungarli, Maval", "text": "The plot is in Tungarli, Maval." },
+        { "title": "Lonavala", "text": "The town is Lonavala, Maharashtra 410403." }
+      ]
+    },
+    "mr": {
+      "title": "या पत्त्याभोवती",
+      "intro": "पत्त्यातून घेतलेली सार्वजनिक ठिकाणे. प्रवासाचा वेळ किंवा टूर सांगितलेले नाही.",
+      "items": [
+        { "title": "नारायणी धाम मंदिर", "text": "व्हिलाचा पत्ता नारायणी धाम मंदिरामागे आहे." },
+        { "title": "तुंगार्ली, मावळ", "text": "प्लॉट तुंगार्ली, मावळ येथे आहे." },
+        { "title": "लोणावळा", "text": "शहर लोणावळा, महाराष्ट्र 410403." }
+      ]
+    },
+    "hi": {
+      "title": "इस पते के आसपास",
+      "intro": "पते से ली गई सार्वजनिक जगहें। यात्रा का समय या टूर नहीं बताया गया।",
+      "items": [
+        { "title": "नारायणी धाम मंदिर", "text": "विला का पता नारायणी धाम मंदिर के पीछे है।" },
+        { "title": "तुंगार्ली, मावल", "text": "प्लॉट तुंगार्ली, मावल में है।" },
+        { "title": "लोनावला", "text": "शहर लोनावला, महाराष्ट्र 410403 है।" }
+      ]
+    }
+  },
+  "i18n": {
+    "en": {
+      "name": "Deena Villa",
+      "tagline": "Private villa in Tungarli, Lonavala",
+      "eyebrow": "Tungarli · Lonavala",
+      "heroTitle": "A private villa in Tungarli.",
+      "heroSubtitle": "Temperature-controlled pool, a garden projector for an outdoor cinema, and a full kitchen. For families and groups.",
+      "ctaPrimary": "Book direct",
+      "ctaSecondary": "WhatsApp",
+      "aboutTitle": "What the stay includes",
+      "aboutParagraphs": [
+        "Deena Villa is a private villa at Survey-82, Plot 1, Tungarli, Maval, behind Narayani Dham Temple, Parsi Colony, Lonavala.",
+        "Listed with the stay: a temperature-controlled pool, a garden projector used as an outdoor cinema, a full kitchen, and stays for families and groups."
+      ],
+      "servicesTitle": "Amenities",
+      "servicesIntro": "Only what is listed for the villa. No rates in this preview.",
+      "galleryTitle": "Sample photos",
+      "galleryIntro": "Free-licence stock photos of villas, pools, and kitchens. They are not photographs of Deena Villa.",
+      "reviewsTitle": "Google rating",
+      "reviewsIntro": "Public Google rating: 4.8 from 241 reviews. Individual reviews are not quoted here.",
+      "locationTitle": "Tungarli",
+      "locationNote": "Survey-82, Plot 1, Tungarli, Maval, behind Narayani Dham Temple, Parsi Colony, Lonavala 410403.",
+      "addressLines": ["Survey-82, Plot 1, behind Narayani Dham Temple", "Parsi Colony, Tungarli, Maval, Lonavala 410403"],
+      "directionsLabel": "Get directions",
+      "mapTitle": "Map of Deena Villa, Tungarli",
+      "formTitle": "Book direct on WhatsApp",
+      "formIntro": "Send a date and a guest count. This preview does not deliver the message until a Web3Forms key is added.",
+      "formDateLabel": "Date",
+      "formGuestsLabel": "Guest count",
+      "footerBlurb": "Private villa in Tungarli, Lonavala.",
+      "whatsappMessage": "Hello Deena Villa, I would like to book the villa."
+    },
+    "mr": {
+      "name": "दीना व्हिला",
+      "tagline": "तुंगार्ली, लोणावळा येथील खाजगी व्हिला",
+      "eyebrow": "तुंगार्ली · लोणावळा",
+      "heroTitle": "तुंगार्लीतील खाजगी व्हिला.",
+      "heroSubtitle": "तापमान नियंत्रित पूल, बाहेरच्या सिनेमासाठी बागेतील प्रोजेक्टर, आणि पूर्ण स्वयंपाकघर. कुटुंबे आणि गटांसाठी.",
+      "ctaPrimary": "थेट बुक करा",
+      "ctaSecondary": "व्हॉट्सअॅप",
+      "aboutTitle": "मुक्कामात काय आहे",
+      "aboutParagraphs": [
+        "दीना व्हिला ही सर्व्हे-82, प्लॉट 1, तुंगार्ली, मावळ, नारायणी धाम मंदिरामागे, पारशी कॉलनी, लोणावळा येथील खाजगी व्हिला आहे.",
+        "मुक्कामासोबत नोंदलेले: तापमान नियंत्रित पूल, बाहेरचा सिनेमा म्हणून बागेतील प्रोजेक्टर, पूर्ण स्वयंपाकघर, आणि कुटुंब व गट मुक्काम."
+      ],
+      "servicesTitle": "सुविधा",
+      "servicesIntro": "व्हिलासाठी जे नोंदले आहे तेवढेच. या पूर्वावलोकनात दर नाहीत.",
+      "galleryTitle": "नमुना फोटो",
+      "galleryIntro": "व्हिला, पूल आणि स्वयंपाकघरांचे मोफत परवाना असलेले स्टॉक फोटो. हे दीना व्हिलाचे फोटो नाहीत.",
+      "reviewsTitle": "Google रेटिंग",
+      "reviewsIntro": "सार्वजनिक Google रेटिंग: 241 रिव्ह्यूंपैकी 4.8. स्वतंत्र रिव्ह्यू येथे दिले नाहीत.",
+      "locationTitle": "तुंगार्ली",
+      "locationNote": "सर्व्हे-82, प्लॉट 1, तुंगार्ली, मावळ, नारायणी धाम मंदिरामागे, पारशी कॉलनी, लोणावळा 410403.",
+      "addressLines": ["सर्व्हे-82, प्लॉट 1, नारायणी धाम मंदिरामागे", "पारशी कॉलनी, तुंगार्ली, मावळ, लोणावळा 410403"],
+      "directionsLabel": "दिशा दाखवा",
+      "mapTitle": "दीना व्हिला, तुंगार्लीचा नकाशा",
+      "formTitle": "व्हॉट्सअॅपवर थेट बुक करा",
+      "formIntro": "तारीख आणि पाहुण्यांची संख्या पाठवा. Web3Forms की जोडेपर्यंत हा पूर्वावलोकन संदेश पाठवत नाही.",
+      "formDateLabel": "तारीख",
+      "formGuestsLabel": "पाहुण्यांची संख्या",
+      "footerBlurb": "तुंगार्ली, लोणावळा येथील खाजगी व्हिला.",
+      "whatsappMessage": "नमस्कार दीना व्हिला, मला व्हिला बुक करायची आहे."
+    },
+    "hi": {
+      "name": "दीना विला",
+      "tagline": "तुंगार्ली, लोनावला का प्राइवेट विला",
+      "eyebrow": "तुंगार्ली · लोनावला",
+      "heroTitle": "तुंगार्ली में एक प्राइवेट विला।",
+      "heroSubtitle": "तापमान नियंत्रित पूल, आउटडोर सिनेमा के लिए बगीचे का प्रोजेक्टर, और पूरी रसोई। परिवार और समूह के लिए।",
+      "ctaPrimary": "सीधे बुक करें",
+      "ctaSecondary": "व्हाट्सऐप",
+      "aboutTitle": "ठहराव में क्या है",
+      "aboutParagraphs": [
+        "दीना विला सर्वे-82, प्लॉट 1, तुंगार्ली, मावल, नारायणी धाम मंदिर के पीछे, पारसी कॉलोनी, लोनावला में एक प्राइवेट विला है।",
+        "ठहराव के साथ जो दर्ज है: तापमान नियंत्रित पूल, आउटडोर सिनेमा के लिए बगीचे का प्रोजेक्टर, पूरी रसोई, और परिवार व समूह का ठहराव।"
+      ],
+      "servicesTitle": "सुविधाएँ",
+      "servicesIntro": "विला के लिए जो सूची में है, बस वही। इस प्रिव्यू में दरें नहीं हैं।",
+      "galleryTitle": "नमूना तस्वीरें",
+      "galleryIntro": "विला, पूल और रसोई की मुफ़्त लाइसेंस वाली स्टॉक तस्वीरें। ये दीना विला की तस्वीरें नहीं हैं।",
+      "reviewsTitle": "Google रेटिंग",
+      "reviewsIntro": "सार्वजनिक Google रेटिंग: 241 रिव्यू में से 4.8। अलग-अलग रिव्यू यहाँ नहीं दिए गए।",
+      "locationTitle": "तुंगार्ली",
+      "locationNote": "सर्वे-82, प्लॉट 1, तुंगार्ली, मावल, नारायणी धाम मंदिर के पीछे, पारसी कॉलोनी, लोनावला 410403।",
+      "addressLines": ["सर्वे-82, प्लॉट 1, नारायणी धाम मंदिर के पीछे", "पारसी कॉलोनी, तुंगार्ली, मावल, लोनावला 410403"],
+      "directionsLabel": "रास्ता देखें",
+      "mapTitle": "दीना विला, तुंगार्ली का नक्शा",
+      "formTitle": "व्हाट्सऐप पर सीधे बुक करें",
+      "formIntro": "तारीख और मेहमानों की संख्या भेजें। Web3Forms की जुड़ने तक यह प्रिव्यू संदेश नहीं भेजता।",
+      "formDateLabel": "तारीख",
+      "formGuestsLabel": "मेहमानों की संख्या",
+      "footerBlurb": "तुंगार्ली, लोनावला का प्राइवेट विला।",
+      "whatsappMessage": "नमस्ते दीना विला, मुझे विला बुक करना है।"
+    }
+  }
+}

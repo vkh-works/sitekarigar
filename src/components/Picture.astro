@@ -1,0 +1,28 @@
+---
+interface Props {
+  img: {
+    src: string;
+    sm: string;
+    w: number;
+    h: number;
+    alt: { en: string; mr: string; hi: string };
+  };
+  priority?: boolean;
+}
+const { img, priority = false } = Astro.props;
+---
+<picture>
+  <source media="(max-width: 800px)" srcset={img.sm} type="image/webp" />
+  <img
+    src={img.src}
+    width={img.w}
+    height={img.h}
+    alt={img.alt.en}
+    data-alt-en={img.alt.en}
+    data-alt-mr={img.alt.mr}
+    data-alt-hi={img.alt.hi}
+    loading={priority ? "eager" : "lazy"}
+    fetchpriority={priority ? "high" : "auto"}
+    decoding={priority ? "sync" : "async"}
+  />
+</picture>

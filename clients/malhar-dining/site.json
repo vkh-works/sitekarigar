@@ -1,0 +1,302 @@
+{
+  "slug": "malhar-dining",
+  "type": "restaurant",
+  "demo": true,
+  "url": "https://malhar-dining.example.com",
+  "monogram": "M",
+  "shortName": { "en": "Malhar", "mr": "मल्हार", "hi": "मल्हार" },
+  "form": { "provider": "web3forms", "accessKey": "DEMO" },
+  "contact": {
+    "phoneE164": "+919021866740",
+    "phoneDisplay": "+91 90218 66740",
+    "whatsapp": "919021866740",
+    "email": "table@malhardining.example",
+    "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=18.5394,73.8936",
+    "reviewsUrl": "https://www.google.com/maps/search/?api=1&query=Koregaon+Park+Pune",
+    "address": {
+      "street": "2nd floor, Lane 5, North Main Road",
+      "locality": "Koregaon Park",
+      "city": "Pune",
+      "region": "Maharashtra",
+      "postalCode": "411001",
+      "country": "IN",
+      "lat": 18.5394,
+      "lng": 73.8936
+    }
+  },
+  "seo": {
+    "title": {
+      "en": "Malhar Dining Room · Indian restaurant in Koregaon Park, Pune",
+      "mr": "मल्हार डायनिंग रूम · कोरेगाव पार्क, पुणे येथील जेवणघर",
+      "hi": "मल्हार डाइनिंग रूम · कोरेगांव पार्क, पुणे का रेस्तरां"
+    },
+    "description": "Fictional demo. A seasonal Indian dining room on Lane 5, Koregaon Park: Konkan fish, saoji, and old Pune sweets."
+  },
+  "schema": { "type": "Restaurant", "priceRange": "₹₹", "servesCuisine": ["Indian", "Konkan", "Maharashtrian"] },
+  "images": {
+    "hero": { "file": "hero.jpg", "en": "Paneer in a tomato-cream gravy, in a copper bowl.", "mr": "तांब्याच्या वाडग्यात टोमॅटो-क्रीम रस्स्यात पनीर.", "hi": "ताँबे के कटोरे में टमाटर-क्रीम ग्रेवी में पनीर।" },
+    "about": { "file": "about.jpg", "en": "A dim dining room with white tablecloths.", "mr": "पांढऱ्या मेजपोशांसह मंद प्रकाश असलेली जेवणाची खोली.", "hi": "सफेद मेज़पोश के साथ मंद भोजन कक्ष।" },
+    "break": { "file": "break.jpg", "en": "A slow meat pot with bread.", "mr": "भाकरीसह मंद मांसाचे भांडे.", "hi": "रोटी के साथ धीमी मांस की कड़ाही।" },
+    "gallery": [
+      { "file": "g1.jpg", "en": "Eggplant in a peanut gravy.", "mr": "शेंगदाणा रस्स्यात वांगी.", "hi": "मूंगफली की ग्रेवी में बैंगन।" },
+      { "file": "g2.jpg", "en": "Paneer tikka on a hot tawa.", "mr": "गरम तव्यावर पनीर टिक्का.", "hi": "गरम तवे पर पनीर टिक्का।" },
+      { "file": "g3.jpg", "en": "Pav bhaji with lemon and onion.", "mr": "लिंबू आणि कांद्यासह पाव भाजी.", "hi": "नींबू और प्याज़ के साथ पाव भाजी।" },
+      { "file": "g4.jpg", "en": "Samosas with chutney.", "mr": "चटणीसह समोसे.", "hi": "चटनी के साथ समोसे।" },
+      { "file": "g5.jpg", "en": "A masala dosa with chutneys.", "mr": "चटण्यांसह मसाला डोसा.", "hi": "चटनियों के साथ मसाला डोसा।" },
+      { "file": "g6.jpg", "en": "Chicken in a tomato gravy with naan.", "mr": "नानसह टोमॅटो रस्स्यात चिकन.", "hi": "नान के साथ टमाटर की ग्रेवी में चिकन।" }
+    ]
+  },
+  "photoCredits": [
+    { "author": "Unsplash contributor", "source": "Unsplash", "sourceUrl": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7", "label": "Paneer gravy" },
+    { "author": "Unsplash contributor", "source": "Unsplash", "sourceUrl": "https://images.unsplash.com/photo-1578474846511-04ba529f0b88", "label": "Dining room" },
+    { "author": "Unsplash contributor", "source": "Unsplash", "sourceUrl": "https://images.unsplash.com/photo-1505253758473-96b7015fcd40", "label": "Slow pot" },
+    { "author": "Unsplash contributor", "source": "Unsplash", "sourceUrl": "https://images.unsplash.com/photo-1596797038530-2c107229654b", "label": "Eggplant gravy" },
+    { "author": "Unsplash contributor", "source": "Unsplash", "sourceUrl": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8", "label": "Paneer tikka" },
+    { "author": "Unsplash contributor", "source": "Unsplash", "sourceUrl": "https://images.unsplash.com/photo-1606491956689-2ea866880c84", "label": "Pav bhaji" },
+    { "author": "Unsplash contributor", "source": "Unsplash", "sourceUrl": "https://images.unsplash.com/photo-1601050690597-df0568f70950", "label": "Samosas" },
+    { "author": "Unsplash contributor", "source": "Unsplash", "sourceUrl": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976", "label": "Masala dosa" },
+    { "author": "Unsplash contributor", "source": "Unsplash", "sourceUrl": "https://images.unsplash.com/photo-1565557623262-b51c2513a641", "label": "Chicken and naan" }
+  ],
+  "facts": [
+    { "value": "48", "en": "seats", "mr": "जागा", "hi": "सीटें" },
+    { "value": "Lane 5", "en": "Koregaon Park", "mr": "कोरेगाव पार्क", "hi": "कोरेगांव पार्क" },
+    { "value": "11:30", "en": "last order", "mr": "शेवटची ऑर्डर", "hi": "आखिरी ऑर्डर" }
+  ],
+  "points": [
+    {
+      "en": { "title": "Two sittings", "text": "A short lunch. A longer dinner. People ask for the corner table." },
+      "mr": { "title": "दोन वेळा", "text": "छोटा लंच. लांब डिनर. लोक कोपऱ्याची टेबल मागतात." },
+      "hi": { "title": "दो पाली", "text": "छोटा लंच। लंबा डिनर। लोग कोने की मेज़ माँगते हैं।" }
+    },
+    {
+      "en": { "title": "Heat, labelled", "text": "Saoji is hot. The menu says so. There is also food for the person who did not come for a dare." },
+      "mr": { "title": "तिखट, लेबल केलेले", "text": "साओजी तिखट आहे. मेनू सांगतो. जे आव्हानासाठी आले नाहीत त्यांच्यासाठीही जेवण आहे." },
+      "hi": { "title": "तीखाई, लिखकर", "text": "साओजी तीखा है। मेनू बताता है। जो चुनौती के लिए नहीं आए, उनके लिए भी खाना है।" }
+    },
+    {
+      "en": { "title": "Last order 11:30", "text": "Enough time for shrikhand. Not a nightclub." },
+      "mr": { "title": "शेवटची ऑर्डर 11:30", "text": "श्रीखंडाला वेळ आहे. नाईटक्लब नाही." },
+      "hi": { "title": "आखिरी ऑर्डर 11:30", "text": "श्रीखंड के लिए समय है। नाइटक्लब नहीं।" }
+    }
+  ],
+  "categories": [
+    {
+      "en": { "title": "To start" },
+      "mr": { "title": "सुरुवात" },
+      "hi": { "title": "शुरुआत" },
+      "items": [
+        {
+          "en": { "name": "Peanut thecha, bhakri", "detail": "Roasted peanut, garlic, a little jaggery.", "price": "₹240", "unit": "plate" },
+          "mr": { "name": "शेंगदाणा ठेचा, भाकरी", "detail": "भाजलेले शेंगदाणे, लसूण, थोडे गूळ.", "price": "₹240", "unit": "प्लेट" },
+          "hi": { "name": "मूंगफली ठेचा, भाकरी", "detail": "भुनी मूंगफली, लहसुन, थोड़ा गुड़।", "price": "₹240", "unit": "प्लेट" }
+        },
+        {
+          "en": { "name": "Kokum cooler", "detail": "Tart and salted, not a syrup drink.", "price": "₹180", "unit": "glass" },
+          "mr": { "name": "कोकम कूलर", "detail": "आंबट आणि मिठाचे, सरबत नाही.", "price": "₹180", "unit": "ग्लास" },
+          "hi": { "name": "कोकम कूलर", "detail": "खट्टा और नमकीन, चाशनी नहीं।", "price": "₹180", "unit": "गिलास" }
+        },
+        {
+          "en": { "name": "Samosa", "detail": "Pea filling, fried to order, mint on the side.", "price": "₹220", "unit": "plate" },
+          "mr": { "name": "समोसा", "detail": "वाटाणा भरण, ऑर्डरवर तळलेला, बाजूला पुदिना.", "price": "₹220", "unit": "प्लेट" },
+          "hi": { "name": "समोसा", "detail": "मटर भरावन, ऑर्डर पर तला, किनारे पुदीना।", "price": "₹220", "unit": "प्लेट" }
+        }
+      ]
+    },
+    {
+      "en": { "title": "The tawa" },
+      "mr": { "title": "तवा" },
+      "hi": { "title": "तवा" },
+      "items": [
+        {
+          "en": { "name": "Masala dosa", "detail": "Crisp, potato, three chutneys.", "price": "₹340", "unit": "plate" },
+          "mr": { "name": "मसाला डोसा", "detail": "कुरकुरीत, बटाटा, तीन चटण्या.", "price": "₹340", "unit": "प्लेट" },
+          "hi": { "name": "मसाला डोसा", "detail": "कुरकुरा, आलू, तीन चटनियाँ।", "price": "₹340", "unit": "प्लेट" }
+        },
+        {
+          "en": { "name": "Pav bhaji", "detail": "The late plate. Butter, onion, lemon.", "price": "₹420", "unit": "plate" },
+          "mr": { "name": "पाव भाजी", "detail": "उशिराची प्लेट. लोणी, कांदा, लिंबू.", "price": "₹420", "unit": "प्लेट" },
+          "hi": { "name": "पाव भाजी", "detail": "देर की प्लेट। मक्खन, प्याज़, नींबू।", "price": "₹420", "unit": "प्लेट" }
+        },
+        {
+          "en": { "name": "Paneer tikka", "detail": "Charcoal, capsicum, a lemon wedge.", "price": "₹540", "unit": "plate" },
+          "mr": { "name": "पनीर टिक्का", "detail": "कोळसा, ढोबळी, लिंबाची फोड.", "price": "₹540", "unit": "प्लेट" },
+          "hi": { "name": "पनीर टिक्का", "detail": "कोयला, शिमला मिर्च, नींबू की फाँक।", "price": "₹540", "unit": "प्लेट" }
+        }
+      ]
+    },
+    {
+      "en": { "title": "The pot" },
+      "mr": { "title": "भांडे" },
+      "hi": { "title": "कड़ाही" },
+      "items": [
+        {
+          "en": { "name": "Chicken makhani", "detail": "Tomato, butter, meant to be shared.", "price": "₹760", "unit": "plate" },
+          "mr": { "name": "चिकन मखनी", "detail": "टोमॅटो, लोणी, शेअर करण्यासाठी.", "price": "₹760", "unit": "प्लेट" },
+          "hi": { "name": "चिकन मखनी", "detail": "टमाटर, मक्खन, बाँटकर खाने के लिए।", "price": "₹760", "unit": "प्लेट" }
+        },
+        {
+          "en": { "name": "Mutton saoji", "detail": "Nagpur heat, a slow pot, extra poli if you ask.", "price": "₹840", "unit": "plate" },
+          "mr": { "name": "मटण साओजी", "detail": "नागपूरची तिखट, मंद आच. पोळी हवी असेल तर सांगा.", "price": "₹840", "unit": "प्लेट" },
+          "hi": { "name": "मटन साओजी", "detail": "नागपुर वाली तीखाई, धीमी आँच। रोटी और चाहिए तो बोलिए।", "price": "₹840", "unit": "प्लेट" }
+        },
+        {
+          "en": { "name": "Baingan, peanut, coconut", "detail": "A Maharashtrian pot. Not shy of garlic.", "price": "₹520", "unit": "plate" },
+          "mr": { "name": "वांगी, शेंगदाणा, नारळ", "detail": "महाराष्ट्रीय भांडे. लसणाची लाज नाही.", "price": "₹520", "unit": "प्लेट" },
+          "hi": { "name": "बैंगन, मूंगफली, नारियल", "detail": "महाराष्ट्रीयन कड़ाही। लहसुन से नहीं कतराती।", "price": "₹520", "unit": "प्लेट" }
+        },
+        {
+          "en": { "name": "Paneer makhani", "detail": "The copper bowl on the way in.", "price": "₹640", "unit": "plate" },
+          "mr": { "name": "पनीर मखनी", "detail": "आत येताना दिसणारे तांब्याचे वाडगे.", "price": "₹640", "unit": "प्लेट" },
+          "hi": { "name": "पनीर मखनी", "detail": "अंदर आते ही दिखने वाला ताँबे का कटोरा।", "price": "₹640", "unit": "प्लेट" }
+        }
+      ]
+    },
+    {
+      "en": { "title": "Sweet" },
+      "mr": { "title": "गोड" },
+      "hi": { "title": "मीठा" },
+      "items": [
+        {
+          "en": { "name": "Puran poli, warm toop", "detail": "A small one, all year.", "price": "₹260", "unit": "piece" },
+          "mr": { "name": "पुरणपोळी, उबदार तूप", "detail": "छोटी, वर्षभर.", "price": "₹260", "unit": "नग" },
+          "hi": { "name": "पुरन पोली, गरम घी", "detail": "छोटी, साल भर।", "price": "₹260", "unit": "पीस" }
+        },
+        {
+          "en": { "name": "Shrikhand", "detail": "Set, pistachio, not a sugar hit.", "price": "₹240", "unit": "bowl" },
+          "mr": { "name": "श्रीखंड", "detail": "घट्ट, पिस्ता, साखरेचा धक्का नाही.", "price": "₹240", "unit": "वाटी" },
+          "hi": { "name": "श्रीखंड", "detail": "जमा हुआ, पिस्ता, चीनी का झटका नहीं।", "price": "₹240", "unit": "कटोरी" }
+        }
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "stars": 5,
+      "en": { "quote": "The saoji is the real heat, not a Koregaon Park toned-down version. Book the corner.", "author": "Aditi Bhide", "meta": "Dinner · sample quote" },
+      "mr": { "quote": "साओजी खरोखर तिखट आहे, कोरेगाव पार्कची सौम्य आवृत्ती नाही. कोपरा बुक करा.", "author": "आदिती भिडे", "meta": "डिनर · नमुना वाक्य" },
+      "hi": { "quote": "साओजी सच में तीखा है, कोरेगांव पार्क वाला हल्का रूप नहीं। कोना बुक करिए।", "author": "आदिति भिड़े", "meta": "डिनर · नमूना वाक्य" }
+    },
+    {
+      "stars": 5,
+      "en": { "quote": "Sol kadhi and bombil on a night it actually rained. We stayed for shrikhand.", "author": "Vikram Patel", "meta": "Monsoon · sample quote" },
+      "mr": { "quote": "पाऊस पडलेल्या रात्री सोल कढी आणि बोंबिल. श्रीखंडासाठी थांबलो.", "author": "विक्रम पटेल", "meta": "पावसाळा · नमुना वाक्य" },
+      "hi": { "quote": "जिस रात सच में बारिश हुई, सोल कढ़ी और बोंबिल। श्रीखंड के लिए रुके।", "author": "विक्रम पटेल", "meta": "बारिश · नमूना वाक्य" }
+    },
+    {
+      "stars": 4,
+      "en": { "quote": "Quiet enough for a work dinner, serious enough for an anniversary.", "author": "Leena Joseph", "meta": "Tuesday · sample quote" },
+      "mr": { "quote": "कामाच्या जेवणाला शांत, वाढदिवसाला गांभीर्याने पुरेसे.", "author": "लीना जोसेफ", "meta": "मंगळवार · नमुना वाक्य" },
+      "hi": { "quote": "काम के खाने के लिए शांत, सालगिरह के लिए गंभीर।", "author": "लीना जोसेफ", "meta": "मंगलवार · नमूना वाक्य" }
+    }
+  ],
+  "hours": [
+    { "day": "monday", "shifts": [] },
+    { "day": "tuesday", "shifts": [{ "open": "12:30", "close": "15:30" }, { "open": "19:00", "close": "23:30" }] },
+    { "day": "wednesday", "shifts": [{ "open": "12:30", "close": "15:30" }, { "open": "19:00", "close": "23:30" }] },
+    { "day": "thursday", "shifts": [{ "open": "12:30", "close": "15:30" }, { "open": "19:00", "close": "23:30" }] },
+    { "day": "friday", "shifts": [{ "open": "12:30", "close": "15:30" }, { "open": "19:00", "close": "23:30" }] },
+    { "day": "saturday", "shifts": [{ "open": "12:30", "close": "16:00" }, { "open": "19:00", "close": "23:30" }] },
+    { "day": "sunday", "shifts": [{ "open": "12:30", "close": "16:00" }, { "open": "19:00", "close": "23:30" }] }
+  ],
+  "i18n": {
+    "en": {
+      "name": "Malhar Dining Room",
+      "tagline": "Seasonal Indian kitchen, Koregaon Park",
+      "eyebrow": "Koregaon Park · Lunch and dinner",
+      "heroTitle": "Coastal heat, charcoal, and a Pune sweet tooth.",
+      "heroSubtitle": "A fictional dining room on Lane 5. Konkan fish, slow saoji, and a tray of old-city sweets. Built for conversation, not a DJ.",
+      "ctaPrimary": "Reserve a table",
+      "ctaSecondary": "WhatsApp",
+      "aboutTitle": "A room above the lane.",
+      "aboutParagraphs": [
+        "Malhar is a fictional dining room on North Main Road: forty-eight seats, a charcoal grill, and a menu that moves when the market does.",
+        "Vegetarian pans stay apart from the coastal fish. Lunch is the short menu. Dinner is when the saoji shows up. Monday the kitchen rests."
+      ],
+      "servicesTitle": "The menu",
+      "servicesIntro": "Sample prices for this fictional room. A real client site would use the kitchen's own card.",
+      "galleryTitle": "Plates and the room",
+      "galleryIntro": "Stock photographs of Indian food and a dining room. Not a real Koregaon Park restaurant.",
+      "reviewsTitle": "Guest words",
+      "reviewsIntro": "Sample sentences for this fictional demo. A live site would show real Google reviews.",
+      "hoursTitle": "Hours",
+      "hoursNote": "Monday the kitchen rests. Two sittings on other days. Times in IST. Last order 11:30pm.",
+      "locationTitle": "Lane 5, above the shops",
+      "locationNote": "Second floor. The staircase is beside the florist. If you miss it, call and someone will wave from the window.",
+      "addressLines": ["2nd floor, Lane 5, North Main Road", "Koregaon Park, Pune 411001"],
+      "directionsLabel": "Get directions",
+      "mapTitle": "Map of Malhar, Koregaon Park",
+      "formTitle": "Hold a table",
+      "formIntro": "Tell us the day and how many seats. This demo does not send the note until a form key is added.",
+      "formDateLabel": "Date",
+      "formGuestsLabel": "Party size",
+      "footerBlurb": "Fictional seasonal kitchen in Koregaon Park, Pune.",
+      "whatsappMessage": "Hello Malhar, I would like a table."
+    },
+    "mr": {
+      "name": "मल्हार डायनिंग रूम",
+      "tagline": "हंगामी भारतीय जेवणघर, कोरेगाव पार्क",
+      "eyebrow": "कोरेगाव पार्क · लंच आणि डिनर",
+      "heroTitle": "किनारपट्टीची तिखट, कोळसा, आणि पुण्याची गोडी.",
+      "heroSubtitle": "लेन 5 वरील काल्पनिक जेवणघर. कोकणचा मासा, मंद साओजी, आणि जुन्या शहरातील गोड. गप्पांसाठी, डीजेसाठी नाही.",
+      "ctaPrimary": "टेबल राखून ठेवा",
+      "ctaSecondary": "व्हॉट्सअॅप",
+      "aboutTitle": "गल्लीच्या वरची खोली.",
+      "aboutParagraphs": [
+        "मल्हार हे नॉर्थ मेन रोडवरील काल्पनिक जेवणघर आहे: अठ्ठेचाळीस जागा, कोळशाची जाळ, आणि बाजाराप्रमाणे बदलणारे मेनू.",
+        "शाकाहारी तवे किनारपट्टीच्या माश्यांपासून वेगळे. लंच छोटा. डिनरला साओजी येतो. सोमवारी स्वयंपाकघर बंद."
+      ],
+      "servicesTitle": "मेनू",
+      "servicesIntro": "या काल्पनिक खोलीच्या नमुना किंमती. खरी साइट स्वयंपाकघराचे स्वतःचे कार्ड वापरेल.",
+      "galleryTitle": "प्लेट्स आणि खोली",
+      "galleryIntro": "भारतीय जेवण आणि जेवणाच्या खोलीचे स्टॉक फोटो. खरे कोरेगाव पार्क रेस्टॉरंट नाही.",
+      "reviewsTitle": "पाहुण्यांचे शब्द",
+      "reviewsIntro": "या काल्पनिक डेमोसाठी नमुना वाक्ये. थेट साइटवर खरे Google रिव्ह्यू येतील.",
+      "hoursTitle": "वेळ",
+      "hoursNote": "सोमवारी स्वयंपाकघर बंद. इतर दिवशी दोन वेळा. वेळा IST. शेवटची ऑर्डर रात्री 11:30.",
+      "locationTitle": "लेन 5, दुकानांच्या वर",
+      "locationNote": "दुसरा मजला. जिना फुलवाला दुकानाशेजारी. चुकलात तर कॉल करा, कोणी खिडकीतून हात करेल.",
+      "addressLines": ["दुसरा मजला, लेन 5, नॉर्थ मेन रोड", "कोरेगाव पार्क, पुणे 411001"],
+      "directionsLabel": "दिशा दाखवा",
+      "mapTitle": "मल्हार, कोरेगाव पार्कचा नकाशा",
+      "formTitle": "टेबल राखून ठेवा",
+      "formIntro": "दिवस आणि किती जागा ते सांगा. फॉर्म की जोडेपर्यंत हा डेमो संदेश पाठवत नाही.",
+      "formDateLabel": "तारीख",
+      "formGuestsLabel": "किती जण",
+      "footerBlurb": "कोरेगाव पार्क, पुणे येथील काल्पनिक हंगामी जेवणघर.",
+      "whatsappMessage": "नमस्कार Malhar, मला टेबल हवे आहे."
+    },
+    "hi": {
+      "name": "मल्हार डाइनिंग रूम",
+      "tagline": "मौसमी भारतीय रसोई, कोरेगांव पार्क",
+      "eyebrow": "कोरेगांव पार्क · लंच और डिनर",
+      "heroTitle": "तट की तीखाई, कोयला, और पुणे की मिठाई।",
+      "heroSubtitle": "लेन 5 पर एक काल्पनिक भोजन कक्ष। कोंकण की मछली, धीमा साओजी, और पुराने शहर की मिठाइयाँ। बातचीत के लिए, डीजे के लिए नहीं।",
+      "ctaPrimary": "टेबल रोकें",
+      "ctaSecondary": "व्हाट्सऐप",
+      "aboutTitle": "गली के ऊपर का कमरा।",
+      "aboutParagraphs": [
+        "मल्हार नॉर्थ मेन रोड पर एक काल्पनिक भोजन कक्ष है: अड़तालीस सीटें, कोयले की आँच, और बाज़ार के साथ बदलता मेनू।",
+        "शाकाहारी तवे तट की मछली से अलग। लंच छोटा। डिनर पर साओजी आता है। सोमवार को रसोई बंद।"
+      ],
+      "servicesTitle": "मेनू",
+      "servicesIntro": "इस काल्पनिक कमरे की नमूना कीमतें। असली साइट रसोई का अपना कार्ड लगाएगी।",
+      "galleryTitle": "प्लेटें और कमरा",
+      "galleryIntro": "भारतीय खाने और भोजन कक्ष की स्टॉक तस्वीरें। कोई असली कोरेगांव पार्क रेस्तरां नहीं।",
+      "reviewsTitle": "मेहमानों के शब्द",
+      "reviewsIntro": "इस काल्पनिक डेमो के लिए नमूना वाक्य। लाइव साइट पर असली Google रिव्यू होंगे।",
+      "hoursTitle": "समय",
+      "hoursNote": "सोमवार को रसोई बंद। बाकी दिन दो पाली। समय IST। आखिरी ऑर्डर रात 11:30।",
+      "locationTitle": "लेन 5, दुकानों के ऊपर",
+      "locationNote": "दूसरी मंज़िल। सीढ़ियाँ फूलवाले की दुकान के पास। चूक जाएँ तो कॉल कीजिए, कोई खिड़की से हाथ हिलाएगा।",
+      "addressLines": ["दूसरी मंज़िल, लेन 5, नॉर्थ मेन रोड", "कोरेगांव पार्क, पुणे 411001"],
+      "directionsLabel": "रास्ता देखें",
+      "mapTitle": "मल्हार, कोरेगांव पार्क का नक्शा",
+      "formTitle": "टेबल रोकें",
+      "formIntro": "दिन और कितनी सीटें बताएँ। फ़ॉर्म की जुड़ने तक यह डेमो संदेश नहीं भेजता।",
+      "formDateLabel": "तारीख",
+      "formGuestsLabel": "कितने लोग",
+      "footerBlurb": "कोरेगांव पार्क, पुणे की काल्पनिक मौसमी रसोई।",
+      "whatsappMessage": "नमस्ते Malhar, मुझे एक टेबल चाहिए।"
+    }
+  }
+}

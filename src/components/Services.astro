@@ -1,0 +1,38 @@
+---
+import { getSite } from "../lib/client";
+import Tri from "./Tri.astro";
+
+const site = getSite();
+---
+<section class="section services" id="menu">
+  <div class="wrap">
+    <header class="section-head reveal">
+      <p class="kicker" aria-hidden="true">02</p>
+      <h2><Tri en={site.i18n.en.servicesTitle} mr={site.i18n.mr.servicesTitle} hi={site.i18n.hi.servicesTitle} /></h2>
+      <p class="intro"><Tri en={site.i18n.en.servicesIntro} mr={site.i18n.mr.servicesIntro} hi={site.i18n.hi.servicesIntro} /></p>
+    </header>
+    <div class="menu-sheet">
+      {site.categories.map((category) => (
+        <div class="category">
+          <h3><Tri en={category.en.title} mr={category.mr.title} hi={category.hi.title} /></h3>
+          <ul>
+            {category.items.map((item) => (
+              <li class:list={["reveal", { "no-price": !item.en.price }]}>
+                <div>
+                  <h4><Tri en={item.en.name} mr={item.mr.name} hi={item.hi.name} /></h4>
+                  <p><Tri en={item.en.detail} mr={item.mr.detail} hi={item.hi.detail} /></p>
+                </div>
+                {item.en.price && (
+                  <p class="price">
+                    <strong><Tri en={item.en.price} mr={item.mr.price} hi={item.hi.price} /></strong>
+                    <span><Tri en={item.en.unit} mr={item.mr.unit} hi={item.hi.unit} /></span>
+                  </p>
+                )}
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
