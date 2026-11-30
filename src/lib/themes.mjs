@@ -1,0 +1,55 @@
+/** Visual presets. Colors live in src/styles/global.css under .theme-* */
+export const themes = {
+  banquet: {
+    label: "Banquet hall",
+    hero: "overlay",
+    header: "overlay",
+    schemaType: "EventVenue",
+    themeColor: "#1c1412",
+    faviconRadius: 2,
+    fonts: ["cormorant", "outfit"],
+    colors: { accent: "#7c2f3b", accentInk: "#fff8f4" },
+  },
+  restaurant: {
+    label: "Restaurant",
+    hero: "sheet",
+    header: "solid",
+    schemaType: "Restaurant",
+    themeColor: "#16211c",
+    faviconRadius: 32,
+    fonts: ["fraunces", "figtree"],
+    colors: { accent: "#a33b10", accentInk: "#fff7f2" },
+  },
+  hotel: {
+    label: "Hotel or resort",
+    hero: "split",
+    header: "solid",
+    schemaType: "Hotel",
+    themeColor: "#1c2b28",
+    faviconRadius: 4,
+    fonts: ["newsreader", "nunito"],
+    colors: { accent: "#9a4632", accentInk: "#fff8f5" },
+  },
+  clinic: {
+    label: "Clinic",
+    hero: "calm",
+    header: "solid",
+    schemaType: "MedicalClinic",
+    themeColor: "#0f6e6b",
+    faviconRadius: 14,
+    fonts: ["source-serif", "source-sans"],
+    colors: { accent: "#0f6e6b", accentInk: "#f3fffe" },
+  },
+  salon: {
+    label: "Salon",
+    hero: "portrait",
+    header: "overlay",
+    schemaType: "BeautySalon",
+    themeColor: "#141012",
+    faviconRadius: 0,
+    fonts: ["bodoni", "outfit"],
+    colors: { accent: "#e7b7ae", accentInk: "#2a1718" },
+  },
+};
+
+export const themeNames = Object.keys(themes);

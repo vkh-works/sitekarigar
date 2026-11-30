@@ -1,0 +1,34 @@
+---
+import { getSite } from "../lib/client";
+import Tri from "./Tri.astro";
+
+const site = getSite();
+---
+<section class="section gallery" id="gallery">
+  <div class="wrap">
+    <header class="section-head reveal">
+      <p class="kicker" aria-hidden="true">03</p>
+      <h2><Tri en={site.i18n.en.galleryTitle} mr={site.i18n.mr.galleryTitle} hi={site.i18n.hi.galleryTitle} /></h2>
+      <p class="intro"><Tri en={site.i18n.en.galleryIntro} mr={site.i18n.mr.galleryIntro} hi={site.i18n.hi.galleryIntro} /></p>
+    </header>
+    <ul class="mosaic">
+      {site.media.gallery.map((photo) => (
+        <li>
+          <button type="button" class="shot" data-full={photo.src}>
+            <img
+              src={photo.sm}
+              width={photo.w}
+              height={photo.h}
+              alt=""
+              loading="lazy"
+              decoding="async"
+            />
+            <span class="sr-only">
+              <Tri en={photo.alt.en} mr={photo.alt.mr} hi={photo.alt.hi} />
+            </span>
+          </button>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>

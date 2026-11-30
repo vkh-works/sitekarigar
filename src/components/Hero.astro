@@ -1,0 +1,53 @@
+---
+import { getSite } from "../lib/client";
+import { themes } from "../lib/themes.mjs";
+import Picture from "./Picture.astro";
+import Tri from "./Tri.astro";
+
+const site = getSite();
+const theme = themes[site.type];
+const hero = site.hero || theme.hero;
+const field = (key: "eyebrow" | "heroTitle" | "heroSubtitle" | "ctaPrimary" | "ctaSecondary") => ({
+  en: site.i18n.en[key],
+  mr: site.i18n.mr[key],
+  hi: site.i18n.hi[key],
+});
+const wa = site.contact.whatsapp;
+---
+<section class={`hero hero-${hero}`} id="top">
+  <div class="hero-media">
+    <Picture img={site.media.hero} priority />
+    <div class="hero-shade" aria-hidden="true"></div>
+    {hero === "portrait" && <div class="hero-frame" aria-hidden="true"></div>}
+  </div>
+  <div class="hero-panel">
+    <div class="hero-copy">
+      <p class="eyebrow"><Tri {...field("eyebrow")} /></p>
+      <h1><Tri {...field("heroTitle")} /></h1>
+      <p class="lede"><Tri {...field("heroSubtitle")} /></p>
+      <div class="hero-actions">
+        <a class="btn btn-solid" href="#enquire"><Tri {...field("ctaPrimary")} /></a>
+        <a
+          class="btn btn-ghost"
+          data-wa={wa}
+          data-msg-en={site.i18n.en.whatsappMessage}
+          data-msg-mr={site.i18n.mr.whatsappMessage}
+          data-msg-hi={site.i18n.hi.whatsappMessage}
+          href={`https://wa.me/${wa}?text=${encodeURIComponent(site.i18n.en.whatsappMessage)}`}
+        >
+          <Tri {...field("ctaSecondary")} />
+        </a>
+      </div>
+      {site.facts.length > 0 && (
+        <dl class="facts">
+          {site.facts.map((fact) => (
+            <div>
+              <dt>{fact.value}</dt>
+              <dd><Tri en={fact.en} mr={fact.mr} hi={fact.hi} /></dd>
+            </div>
+          ))}
+        </dl>
+      )}
+    </div>
+  </div>
+</section>

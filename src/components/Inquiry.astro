@@ -1,0 +1,55 @@
+---
+import { getSite } from "../lib/client";
+import { ui } from "../i18n/ui";
+import Tri from "./Tri.astro";
+
+const site = getSite();
+const showGuests = [site.i18n.en, site.i18n.mr, site.i18n.hi].some((copy) => copy.formGuestsLabel.trim());
+---
+<section class="section enquire" id="enquire">
+  <div class="wrap">
+    <div class="enquire-panel reveal">
+      <p class="kicker" aria-hidden="true">07</p>
+      <h2><Tri en={site.i18n.en.formTitle} mr={site.i18n.mr.formTitle} hi={site.i18n.hi.formTitle} /></h2>
+      <p class="intro"><Tri en={site.i18n.en.formIntro} mr={site.i18n.mr.formIntro} hi={site.i18n.hi.formIntro} /></p>
+      <form id="enquiry" novalidate>
+        {site.form.provider === "web3forms" && (
+          <input type="hidden" name="access_key" value={site.form.accessKey} />
+        )}
+        <input type="hidden" name="subject" value={`Enquiry · ${site.i18n.en.name}`} />
+        <div class="hp" aria-hidden="true">
+          <label>Company <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" /></label>
+        </div>
+        <div class="form-grid">
+          <label>
+            <span><Tri en={ui.en.name} mr={ui.mr.name} hi={ui.hi.name} /></span>
+            <input name="name" autocomplete="name" required />
+          </label>
+          <label>
+            <span><Tri en={ui.en.phone} mr={ui.mr.phone} hi={ui.hi.phone} /></span>
+            <input name="phone" type="tel" inputmode="tel" autocomplete="tel" required />
+          </label>
+          <label>
+            <span><Tri en={site.i18n.en.formDateLabel} mr={site.i18n.mr.formDateLabel} hi={site.i18n.hi.formDateLabel} /></span>
+            <input name="date" type="date" />
+          </label>
+          {showGuests && (
+            <label>
+              <span><Tri en={site.i18n.en.formGuestsLabel} mr={site.i18n.mr.formGuestsLabel} hi={site.i18n.hi.formGuestsLabel} /></span>
+              <input name="guests" inputmode="numeric" />
+            </label>
+          )}
+          <label class="span-2">
+            <span><Tri en={ui.en.message} mr={ui.mr.message} hi={ui.hi.message} /></span>
+            <textarea name="message" rows="4"></textarea>
+          </label>
+        </div>
+        <p class="form-status" data-form-status hidden>
+          <span class="t" lang="en" data-form-lang="en"></span><span class="t" lang="mr" data-form-lang="mr"></span><span class="t" lang="hi" data-form-lang="hi"></span>
+        </p>
+        <button class="btn btn-solid" type="submit"><Tri en={ui.en.send} mr={ui.mr.send} hi={ui.hi.send} /></button>
+        <p class="fine"><Tri en={ui.en.formPrivacy} mr={ui.mr.formPrivacy} hi={ui.hi.formPrivacy} /></p>
+      </form>
+    </div>
+  </div>
+</section>

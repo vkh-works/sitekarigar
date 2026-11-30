@@ -1,0 +1,263 @@
+{
+  "slug": "elephant-and-co",
+  "type": "restaurant",
+  "pitch": true,
+  "indexable": false,
+  "url": "https://elephant-and-co.example.com",
+  "monogram": "EC",
+  "shortName": { "en": "Elephant and Co.", "mr": "Elephant and Co.", "hi": "Elephant and Co." },
+  "form": { "provider": "web3forms", "accessKey": "DEMO" },
+  "rating": { "value": 4.3, "count": 3618 },
+  "contact": {
+    "phoneE164": "+919028104800",
+    "phoneDisplay": "+91 90281 04800",
+    "whatsapp": "919028104800",
+    "instagram": "@elephantandco_india",
+    "instagramUrl": "https://www.instagram.com/elephantandco_india/",
+    "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=18.5644667,73.7803496",
+    "reviewsUrl": "https://www.google.com/maps/search/?api=1&query=Elephant%20and%20Co%20Baner%20Pune",
+    "address": {
+      "street": "1B, Ground Floor, Sai Heritage, Shop No. 5, Survey No. 131/1, Baner Rd",
+      "locality": "Baner",
+      "city": "Pune",
+      "region": "Maharashtra",
+      "postalCode": "411045",
+      "country": "IN",
+      "lat": 18.5644667,
+      "lng": 73.7803496
+    }
+  },
+  "seo": {
+    "title": {
+      "en": "Elephant and Co. · Gastropub in Baner, Pune",
+      "mr": "Elephant and Co. · बाणेर, पुणे येथील गॅस्ट्रोपब",
+      "hi": "Elephant and Co. · बाणेर, पुणे का गैस्ट्रोपब"
+    },
+    "description": "Gastropub on Baner Road, Pune. Sharing plates, beer and cocktails, patio seating, brunch and late dinners. Demo preview by SiteKarigar."
+  },
+  "schema": { "type": "Restaurant" },
+  "images": {
+    "hero": {
+      "file": "hero.jpg",
+      "en": "Stock photo of a restaurant dining room. Not Elephant and Co.",
+      "mr": "रेस्टॉरंटच्या जेवणाच्या खोलीचा स्टॉक फोटो. हा Elephant and Co. नाही.",
+      "hi": "रेस्तरां के भोजन कक्ष की स्टॉक तस्वीर। यह Elephant and Co. नहीं है।"
+    },
+    "about": {
+      "file": "about.jpg",
+      "en": "Stock photo of a set table in a casual restaurant. Not Elephant and Co.",
+      "mr": "साध्या रेस्टॉरंटमधील टेबलचा स्टॉक फोटो. हा Elephant and Co. नाही.",
+      "hi": "एक साधारण रेस्तरां में सजी मेज़ की स्टॉक तस्वीर। यह Elephant and Co. नहीं है।"
+    },
+    "gallery": [
+      {
+        "file": "g1.jpg",
+        "en": "Stock photo of a cocktail being poured.",
+        "mr": "कॉकटेल ओततानाचा स्टॉक फोटो.",
+        "hi": "कॉकटेल परोसे जाते हुए की स्टॉक तस्वीर।"
+      },
+      {
+        "file": "g2.jpg",
+        "en": "Stock photo of a shared plate on a restaurant table.",
+        "mr": "रेस्टॉरंटच्या टेबलवरील शेअर प्लेटचा स्टॉक फोटो.",
+        "hi": "रेस्तरां की मेज़ पर शेयर प्लेट की स्टॉक तस्वीर।"
+      },
+      {
+        "file": "g3.jpg",
+        "en": "Stock photo of a brunch plate.",
+        "mr": "ब्रंच प्लेटचा स्टॉक फोटो.",
+        "hi": "ब्रंच प्लेट की स्टॉक तस्वीर।"
+      }
+    ]
+  },
+  "photoCredits": [
+    { "author": "Unsplash contributor", "source": "Unsplash", "sourceUrl": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4", "label": "Dining room" },
+    { "author": "Unsplash contributor", "source": "Unsplash", "sourceUrl": "https://images.unsplash.com/photo-1544148103-0773bf10d330", "label": "Set table" },
+    { "author": "Unsplash contributor", "source": "Unsplash", "sourceUrl": "https://images.unsplash.com/photo-1470337458703-46ad1756a187", "label": "Cocktail" },
+    { "author": "Unsplash contributor", "source": "Unsplash", "sourceUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0", "label": "Shared plate" },
+    { "author": "Unsplash contributor", "source": "Unsplash", "sourceUrl": "https://images.unsplash.com/photo-1533089860892-a7c6f0a88666", "label": "Brunch plate" }
+  ],
+  "facts": [
+    { "value": "4.3", "en": "Google rating", "mr": "Google रेटिंग", "hi": "Google रेटिंग" },
+    { "value": "3,618", "en": "Google reviews", "mr": "Google रिव्ह्यू", "hi": "Google रिव्यू" },
+    { "value": "Patio", "en": "seating", "mr": "बाहेर बसणे", "hi": "बाहर बैठना" }
+  ],
+  "points": [
+    {
+      "en": { "title": "Sharing plates", "text": "Food is served as plates to share." },
+      "mr": { "title": "शेअरिंग प्लेट्स", "text": "जेवण शेअर करण्यासाठी प्लेट्सवर येते." },
+      "hi": { "title": "शेयरिंग प्लेट्स", "text": "खाना बाँटकर खाने वाली प्लेटों में मिलता है।" }
+    },
+    {
+      "en": { "title": "Beer and cocktails", "text": "The gastropub serves beer and cocktails." },
+      "mr": { "title": "बिअर आणि कॉकटेल", "text": "गॅस्ट्रोपबमध्ये बिअर आणि कॉकटेल मिळतात." },
+      "hi": { "title": "बियर और कॉकटेल", "text": "गैस्ट्रोपब में बियर और कॉकटेल मिलते हैं।" }
+    },
+    {
+      "en": { "title": "Patio seating", "text": "There is patio seating." },
+      "mr": { "title": "पॅटिओ सीटिंग", "text": "बाहेर बसण्याची जागा आहे." },
+      "hi": { "title": "पेटियो सीटिंग", "text": "बाहर बैठने की जगह है।" }
+    }
+  ],
+  "categories": [
+    {
+      "en": { "title": "On the menu" },
+      "mr": { "title": "मेनूवर" },
+      "hi": { "title": "मेनू पर" },
+      "items": [
+        {
+          "en": { "name": "Sharing plates", "detail": "Plates meant to be shared. No dish list or prices in this preview.", "price": "", "unit": "" },
+          "mr": { "name": "शेअरिंग प्लेट्स", "detail": "शेअर करण्यासाठी प्लेट्स. या पूर्वावलोकनात पदार्थ किंवा किंमती नाहीत.", "price": "", "unit": "" },
+          "hi": { "name": "शेयरिंग प्लेट्स", "detail": "बाँटकर खाने की प्लेटें। इस प्रिव्यू में व्यंजन या कीमतें नहीं हैं।", "price": "", "unit": "" }
+        },
+        {
+          "en": { "name": "Beer", "detail": "Beer is served.", "price": "", "unit": "" },
+          "mr": { "name": "बिअर", "detail": "बिअर मिळते.", "price": "", "unit": "" },
+          "hi": { "name": "बियर", "detail": "बियर मिलती है।", "price": "", "unit": "" }
+        },
+        {
+          "en": { "name": "Cocktails", "detail": "Cocktails are served.", "price": "", "unit": "" },
+          "mr": { "name": "कॉकटेल", "detail": "कॉकटेल मिळतात.", "price": "", "unit": "" },
+          "hi": { "name": "कॉकटेल", "detail": "कॉकटेल मिलते हैं।", "price": "", "unit": "" }
+        }
+      ]
+    }
+  ],
+  "reviews": [],
+  "extras": {
+    "en": {
+      "title": "Brunch and late dinners",
+      "intro": "These are the meal times named for this place. No event calendar is included.",
+      "items": [
+        { "title": "Brunch", "text": "Brunch is served." },
+        { "title": "Late dinners", "text": "Late dinners are served." }
+      ]
+    },
+    "mr": {
+      "title": "ब्रंच आणि लेट डिनर",
+      "intro": "या ठिकाणासाठी सांगितलेले जेवणाचे वेळ. कार्यक्रमाची यादी येथे नाही.",
+      "items": [
+        { "title": "ब्रंच", "text": "ब्रंच मिळतो." },
+        { "title": "लेट डिनर", "text": "लेट डिनर मिळतो." }
+      ]
+    },
+    "hi": {
+      "title": "ब्रंच और लेट डिनर",
+      "intro": "इस जगह के लिए बताए गए भोजन के समय। यहाँ कार्यक्रमों की सूची नहीं है।",
+      "items": [
+        { "title": "ब्रंच", "text": "ब्रंच मिलता है।" },
+        { "title": "लेट डिनर", "text": "लेट डिनर मिलता है।" }
+      ]
+    }
+  },
+  "hours": [
+    { "day": "monday", "shifts": [{ "open": "12:00", "close": "00:00" }] },
+    { "day": "tuesday", "shifts": [{ "open": "13:30", "close": "00:00" }] },
+    { "day": "wednesday", "shifts": [{ "open": "12:00", "close": "00:00" }] },
+    { "day": "thursday", "shifts": [{ "open": "12:00", "close": "00:00" }] },
+    { "day": "friday", "shifts": [{ "open": "12:00", "close": "00:00" }] },
+    { "day": "saturday", "shifts": [{ "open": "12:00", "close": "00:00" }] },
+    { "day": "sunday", "shifts": [{ "open": "12:00", "close": "00:00" }] }
+  ],
+  "i18n": {
+    "en": {
+      "name": "Elephant and Co.",
+      "tagline": "Gastropub on Baner Road",
+      "eyebrow": "Baner · Pune",
+      "heroTitle": "A gastropub on Baner Road.",
+      "heroSubtitle": "Sharing plates, beer and cocktails, patio seating, brunch and late dinners. Ground floor, Sai Heritage.",
+      "ctaPrimary": "Book a table",
+      "ctaSecondary": "WhatsApp",
+      "aboutTitle": "What is listed",
+      "aboutParagraphs": [
+        "Elephant and Co. is a gastropub at Sai Heritage, Shop No. 5, on Baner Road, Pune.",
+        "This page only repeats the public facts: sharing plates, beer and cocktails, patio seating, brunch and late dinners."
+      ],
+      "servicesTitle": "Menu highlights",
+      "servicesIntro": "Category names only. No dishes and no prices.",
+      "galleryTitle": "Sample photos",
+      "galleryIntro": "Free-licence stock photos of a gastropub mood. They are not photographs of this business.",
+      "reviewsTitle": "Google rating",
+      "reviewsIntro": "Public Google rating: 4.3 from 3,618 reviews. Individual reviews are not quoted here.",
+      "hoursTitle": "Hours",
+      "hoursNote": "Monday 12pm–12am. Tuesday 1:30pm–12am. Wednesday to Sunday 12pm–12am. Times in IST.",
+      "locationTitle": "Baner Road",
+      "locationNote": "1B, Ground Floor, Sai Heritage, Shop No. 5, Survey No. 131/1, Baner Rd, Baner, Pune 411045.",
+      "addressLines": ["1B, Ground Floor, Sai Heritage, Shop No. 5", "Survey No. 131/1, Baner Rd, Baner, Pune 411045"],
+      "directionsLabel": "Get directions",
+      "mapTitle": "Map of Elephant and Co., Baner",
+      "formTitle": "Book a table on WhatsApp",
+      "formIntro": "Send a date and a party size. This preview does not deliver the message until a Web3Forms key is added.",
+      "formDateLabel": "Date",
+      "formGuestsLabel": "Party size",
+      "footerBlurb": "Gastropub in Baner, Pune.",
+      "whatsappMessage": "Hello Elephant and Co., I would like to book a table."
+    },
+    "mr": {
+      "name": "Elephant and Co.",
+      "tagline": "बाणेर रोडवरील गॅस्ट्रोपब",
+      "eyebrow": "बाणेर · पुणे",
+      "heroTitle": "बाणेर रोडवरील गॅस्ट्रोपब.",
+      "heroSubtitle": "शेअरिंग प्लेट्स, बिअर आणि कॉकटेल, पॅटिओ सीटिंग, ब्रंच आणि लेट डिनर. साई हेरिटेज, तळमजला.",
+      "ctaPrimary": "टेबल बुक करा",
+      "ctaSecondary": "व्हॉट्सअॅप",
+      "aboutTitle": "जे नोंदले आहे",
+      "aboutParagraphs": [
+        "Elephant and Co. हे बाणेर रोड, पुणे येथील साई हेरिटेजमधील दुकान क्रमांक 5 येथील गॅस्ट्रोपब आहे.",
+        "या पानावर फक्त सार्वजनिक माहिती आहे: शेअरिंग प्लेट्स, बिअर आणि कॉकटेल, पॅटिओ सीटिंग, ब्रंच आणि लेट डिनर."
+      ],
+      "servicesTitle": "मेनू हायलाइट्स",
+      "servicesIntro": "फक्त प्रकारांची नावे. पदार्थ आणि किंमती नाहीत.",
+      "galleryTitle": "नमुना फोटो",
+      "galleryIntro": "गॅस्ट्रोपबच्या मूडचे मोफत परवाना असलेले स्टॉक फोटो. हे या व्यवसायाचे फोटो नाहीत.",
+      "reviewsTitle": "Google रेटिंग",
+      "reviewsIntro": "सार्वजनिक Google रेटिंग: 3,618 रिव्ह्यूंपैकी 4.3. स्वतंत्र रिव्ह्यू येथे दिले नाहीत.",
+      "hoursTitle": "वेळ",
+      "hoursNote": "सोमवार दुपारी 12 ते रात्री 12. मंगळवार दुपारी 1:30 ते रात्री 12. बुधवार ते रविवार दुपारी 12 ते रात्री 12. वेळा IST.",
+      "locationTitle": "बाणेर रोड",
+      "locationNote": "1B, तळमजला, साई हेरिटेज, दुकान क्र. 5, सर्व्हे क्र. 131/1, बाणेर रोड, बाणेर, पुणे 411045.",
+      "addressLines": ["1B, तळमजला, साई हेरिटेज, दुकान क्र. 5", "सर्व्हे क्र. 131/1, बाणेर रोड, बाणेर, पुणे 411045"],
+      "directionsLabel": "दिशा दाखवा",
+      "mapTitle": "Elephant and Co., बाणेरचा नकाशा",
+      "formTitle": "व्हॉट्सअॅपवर टेबल बुक करा",
+      "formIntro": "तारीख आणि किती जण ते पाठवा. Web3Forms की जोडेपर्यंत हा पूर्वावलोकन संदेश पाठवत नाही.",
+      "formDateLabel": "तारीख",
+      "formGuestsLabel": "किती जण",
+      "footerBlurb": "बाणेर, पुणे येथील गॅस्ट्रोपब.",
+      "whatsappMessage": "नमस्कार Elephant and Co., मला टेबल बुक करायचे आहे."
+    },
+    "hi": {
+      "name": "Elephant and Co.",
+      "tagline": "बाणेर रोड पर गैस्ट्रोपब",
+      "eyebrow": "बाणेर · पुणे",
+      "heroTitle": "बाणेर रोड पर एक गैस्ट्रोपब।",
+      "heroSubtitle": "शेयरिंग प्लेट्स, बियर और कॉकटेल, पेटियो सीटिंग, ब्रंच और लेट डिनर। साई हेरिटेज, ग्राउंड फ्लोर।",
+      "ctaPrimary": "टेबल बुक करें",
+      "ctaSecondary": "व्हाट्सऐप",
+      "aboutTitle": "जो दर्ज है",
+      "aboutParagraphs": [
+        "Elephant and Co. बाणेर रोड, पुणे पर साई हेरिटेज की दुकान नंबर 5 में एक गैस्ट्रोपब है।",
+        "इस पेज पर केवल सार्वजनिक बातें हैं: शेयरिंग प्लेट्स, बियर और कॉकटेल, पेटियो सीटिंग, ब्रंच और लेट डिनर।"
+      ],
+      "servicesTitle": "मेनू हाइलाइट्स",
+      "servicesIntro": "सिर्फ श्रेणियों के नाम। न व्यंजन, न कीमतें।",
+      "galleryTitle": "नमूना तस्वीरें",
+      "galleryIntro": "गैस्ट्रोपब के मूड की मुफ़्त लाइसेंस वाली स्टॉक तस्वीरें। ये इस कारोबार की तस्वीरें नहीं हैं।",
+      "reviewsTitle": "Google रेटिंग",
+      "reviewsIntro": "सार्वजनिक Google रेटिंग: 3,618 रिव्यू में से 4.3। अलग-अलग रिव्यू यहाँ नहीं दिए गए।",
+      "hoursTitle": "समय",
+      "hoursNote": "सोमवार दोपहर 12 से रात 12। मंगलवार दोपहर 1:30 से रात 12। बुधवार से रविवार दोपहर 12 से रात 12। समय IST।",
+      "locationTitle": "बाणेर रोड",
+      "locationNote": "1B, ग्राउंड फ्लोर, साई हेरिटेज, दुकान नंबर 5, सर्वे नंबर 131/1, बाणेर रोड, बाणेर, पुणे 411045।",
+      "addressLines": ["1B, ग्राउंड फ्लोर, साई हेरिटेज, दुकान नंबर 5", "सर्वे नंबर 131/1, बाणेर रोड, बाणेर, पुणे 411045"],
+      "directionsLabel": "रास्ता देखें",
+      "mapTitle": "Elephant and Co., बाणेर का नक्शा",
+      "formTitle": "व्हाट्सऐप पर टेबल बुक करें",
+      "formIntro": "तारीख और लोगों की संख्या भेजें। Web3Forms की जुड़ने तक यह प्रिव्यू संदेश नहीं भेजता।",
+      "formDateLabel": "तारीख",
+      "formGuestsLabel": "कितने लोग",
+      "footerBlurb": "बाणेर, पुणे का गैस्ट्रोपब।",
+      "whatsappMessage": "नमस्ते Elephant and Co., मुझे टेबल बुक करनी है।"
+    }
+  }
+}

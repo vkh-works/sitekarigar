@@ -1,0 +1,226 @@
+{
+  "slug": "mantra-inn",
+  "type": "hotel",
+  "pitch": true,
+  "indexable": false,
+  "url": "https://mantra-inn.example.com",
+  "monogram": "MI",
+  "shortName": { "en": "Mantra Inn", "mr": "मंत्रा इन", "hi": "मंत्रा इन" },
+  "form": { "provider": "web3forms", "accessKey": "DEMO" },
+  "rating": { "value": 4.9, "count": 135 },
+  "contact": {
+    "phoneE164": "+918265051976",
+    "phoneDisplay": "+91 82650 51976",
+    "whatsapp": "918265051976",
+    "email": "mantrainn5@gmail.com",
+    "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=18.5726091,73.9559404",
+    "reviewsUrl": "https://www.google.com/maps/search/?api=1&query=Mantra%20Inn%20Wagholi%20Pune",
+    "address": {
+      "street": "Gat No 1347/4, Pune Nagar Rd, behind Suzuki Showroom",
+      "locality": "Ubale Nagar, Wagholi",
+      "city": "Pune",
+      "region": "Maharashtra",
+      "postalCode": "412207",
+      "country": "IN",
+      "lat": 18.5726091,
+      "lng": 73.9559404
+    }
+  },
+  "seo": {
+    "title": {
+      "en": "Mantra Inn · Hotel in Wagholi, Pune",
+      "mr": "मंत्रा इन · वाघोली, पुणे येथील हॉटेल",
+      "hi": "मंत्रा इन · वाघोली, पुणे का होटल"
+    },
+    "description": "Hotel in Ubale Nagar, Wagholi. AC rooms, free Wi-Fi and parking, paid breakfast, laundry and room service. Pet-friendly and child-friendly. Demo preview by SiteKarigar."
+  },
+  "schema": { "type": "Hotel" },
+  "images": {
+    "hero": {
+      "file": "hero.jpg",
+      "en": "Stock photo of a hotel room. Not a room at Mantra Inn.",
+      "mr": "हॉटेल खोलीचा स्टॉक फोटो. ही मंत्रा इनची खोली नाही.",
+      "hi": "होटल कमरे की स्टॉक तस्वीर। यह मंत्रा इन का कमरा नहीं है।"
+    },
+    "about": {
+      "file": "about.jpg",
+      "en": "Stock photo of another hotel room. Not Mantra Inn.",
+      "mr": "दुसऱ्या हॉटेल खोलीचा स्टॉक फोटो. हे मंत्रा इन नाही.",
+      "hi": "एक और होटल कमरे की स्टॉक तस्वीर। यह मंत्रा इन नहीं है।"
+    },
+    "gallery": [
+      {
+        "file": "g1.jpg",
+        "en": "Stock photo of a simple bedroom.",
+        "mr": "साध्या बेडरूमचा स्टॉक फोटो.",
+        "hi": "एक साधारण बेडरूम की स्टॉक तस्वीर।"
+      },
+      {
+        "file": "g2.jpg",
+        "en": "Stock photo of a breakfast plate. Not the hotel's breakfast.",
+        "mr": "नाश्त्याच्या प्लेटचा स्टॉक फोटो. हा हॉटेलचा नाश्ता नाही.",
+        "hi": "नाश्ते की प्लेट की स्टॉक तस्वीर। यह होटल का नाश्ता नहीं है।"
+      },
+      {
+        "file": "g3.jpg",
+        "en": "Stock photo of a bed in a bedroom.",
+        "mr": "बेडरूममधील पलंगाचा स्टॉक फोटो.",
+        "hi": "बेडरूम में बिस्तर की स्टॉक तस्वीर।"
+      }
+    ]
+  },
+  "photoCredits": [
+    { "author": "Unsplash contributor", "source": "Unsplash", "sourceUrl": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304", "label": "Hotel room" },
+    { "author": "Unsplash contributor", "source": "Unsplash", "sourceUrl": "https://images.unsplash.com/photo-1631049552057-403cdb8f0658", "label": "Hotel room, wider view" },
+    { "author": "Unsplash contributor", "source": "Unsplash", "sourceUrl": "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af", "label": "Simple bedroom" },
+    { "author": "Unsplash contributor", "source": "Unsplash", "sourceUrl": "https://images.unsplash.com/photo-1533089860892-a7c6f0a88666", "label": "Breakfast plate" },
+    { "author": "Unsplash contributor", "source": "Unsplash", "sourceUrl": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85", "label": "Bedroom" }
+  ],
+  "facts": [
+    { "value": "4.9", "en": "Google rating", "mr": "Google रेटिंग", "hi": "Google रेटिंग" },
+    { "value": "135", "en": "Google reviews", "mr": "Google रिव्ह्यू", "hi": "Google रिव्यू" },
+    { "value": "AC", "en": "rooms", "mr": "खोल्या", "hi": "कमरे" }
+  ],
+  "points": [
+    {
+      "en": { "title": "Free Wi-Fi", "text": "Wi-Fi is free." },
+      "mr": { "title": "मोफत वाय-फाय", "text": "वाय-फाय मोफत आहे." },
+      "hi": { "title": "मुफ़्त वाई-फाई", "text": "वाई-फाई मुफ़्त है।" }
+    },
+    {
+      "en": { "title": "Free parking", "text": "Parking is free." },
+      "mr": { "title": "मोफत पार्किंग", "text": "पार्किंग मोफत आहे." },
+      "hi": { "title": "मुफ़्त पार्किंग", "text": "पार्किंग मुफ़्त है।" }
+    },
+    {
+      "en": { "title": "Paid breakfast", "text": "Breakfast is available and it is paid. The price is not listed here." },
+      "mr": { "title": "सशुल्क नाश्ता", "text": "नाश्ता मिळतो आणि तो सशुल्क आहे. किंमत येथे दिलेली नाही." },
+      "hi": { "title": "सशुल्क नाश्ता", "text": "नाश्ता मिलता है और वह सशुल्क है। कीमत यहाँ नहीं है।" }
+    },
+    {
+      "en": { "title": "Laundry and room service", "text": "Laundry and room service are available." },
+      "mr": { "title": "लॉन्ड्री आणि रूम सर्व्हिस", "text": "लॉन्ड्री आणि रूम सर्व्हिस मिळते." },
+      "hi": { "title": "लॉन्ड्री और रूम सर्विस", "text": "लॉन्ड्री और रूम सर्विस मिलती है।" }
+    },
+    {
+      "en": { "title": "Pet-friendly", "text": "The hotel is pet-friendly." },
+      "mr": { "title": "पाळीव प्राण्यांसाठी", "text": "हॉटेल पाळीव प्राण्यांसाठी खुले आहे." },
+      "hi": { "title": "पालतू जानवरों के लिए", "text": "होटल पालतू जानवरों के लिए खुला है।" }
+    },
+    {
+      "en": { "title": "Child-friendly", "text": "The hotel is child-friendly." },
+      "mr": { "title": "मुलांसाठी", "text": "हॉटेल मुलांसाठी सोयीचे आहे." },
+      "hi": { "title": "बच्चों के लिए", "text": "होटल बच्चों के लिए सुविधाजनक है।" }
+    }
+  ],
+  "categories": [
+    {
+      "en": { "title": "Rooms" },
+      "mr": { "title": "खोल्या" },
+      "hi": { "title": "कमरे" },
+      "items": [
+        {
+          "en": { "name": "AC rooms", "detail": "Rooms are air-conditioned. Room types and rates are not listed in this preview.", "price": "", "unit": "" },
+          "mr": { "name": "एसी खोल्या", "detail": "खोल्या एअर-कंडिशन आहेत. खोलीचे प्रकार आणि दर या पूर्वावलोकनात नाहीत.", "price": "", "unit": "" },
+          "hi": { "name": "एसी कमरे", "detail": "कमरे एयर-कंडीशन्ड हैं। कमरे के प्रकार और दरें इस प्रिव्यू में नहीं हैं।", "price": "", "unit": "" }
+        }
+      ]
+    }
+  ],
+  "reviews": [],
+  "i18n": {
+    "en": {
+      "name": "Mantra Inn",
+      "tagline": "Hotel in Wagholi, Pune",
+      "eyebrow": "Wagholi · Pune",
+      "heroTitle": "AC rooms in Wagholi.",
+      "heroSubtitle": "Free Wi-Fi and parking. Paid breakfast. Laundry and room service. Pet-friendly and child-friendly.",
+      "ctaPrimary": "Book direct",
+      "ctaSecondary": "WhatsApp",
+      "aboutTitle": "What is listed",
+      "aboutParagraphs": [
+        "Mantra Inn is a hotel at Gat No 1347/4, Pune Nagar Road, behind the Suzuki Showroom, Ubale Nagar, Wagholi, Pune.",
+        "Listed for the stay: AC rooms, free Wi-Fi, free parking, paid breakfast, laundry, room service, and a pet-friendly, child-friendly hotel."
+      ],
+      "servicesTitle": "Rooms",
+      "servicesIntro": "Only the room fact that is public. No rates.",
+      "galleryTitle": "Sample photos",
+      "galleryIntro": "Free-licence stock photos of hotel rooms and a breakfast plate. They are not photographs of Mantra Inn.",
+      "reviewsTitle": "Google rating",
+      "reviewsIntro": "Public Google rating: 4.9 from 135 reviews. Individual reviews are not quoted here.",
+      "locationTitle": "Ubale Nagar, Wagholi",
+      "locationNote": "Gat No 1347/4, Pune Nagar Rd, behind Suzuki Showroom, Ubale Nagar, Wagholi, Pune 412207.",
+      "addressLines": ["Gat No 1347/4, Pune Nagar Rd", "Behind Suzuki Showroom, Ubale Nagar, Wagholi, Pune 412207"],
+      "directionsLabel": "Get directions",
+      "mapTitle": "Map of Mantra Inn, Wagholi",
+      "formTitle": "Book direct on WhatsApp",
+      "formIntro": "Send a date and how many people. This preview does not deliver the message until a Web3Forms key is added.",
+      "formDateLabel": "Date",
+      "formGuestsLabel": "How many people",
+      "footerBlurb": "Hotel in Ubale Nagar, Wagholi, Pune.",
+      "whatsappMessage": "Hello Mantra Inn, I would like to book a room."
+    },
+    "mr": {
+      "name": "मंत्रा इन",
+      "tagline": "वाघोली, पुणे येथील हॉटेल",
+      "eyebrow": "वाघोली · पुणे",
+      "heroTitle": "वाघोलीतील एसी खोल्या.",
+      "heroSubtitle": "मोफत वाय-फाय आणि पार्किंग. सशुल्क नाश्ता. लॉन्ड्री आणि रूम सर्व्हिस. पाळीव प्राणी आणि मुलांसाठी खुले.",
+      "ctaPrimary": "थेट बुक करा",
+      "ctaSecondary": "व्हॉट्सअॅप",
+      "aboutTitle": "जे नोंदले आहे",
+      "aboutParagraphs": [
+        "मंत्रा इन हे गट नंबर 1347/4, पुणे नगर रोड, सुझुकी शोरूममागे, उबाळे नगर, वाघोली, पुणे येथील हॉटेल आहे.",
+        "मुक्कामासाठी नोंदलेले: एसी खोल्या, मोफत वाय-फाय, मोफत पार्किंग, सशुल्क नाश्ता, लॉन्ड्री, रूम सर्व्हिस, आणि पाळीव प्राणी व मुलांसाठी खुले हॉटेल."
+      ],
+      "servicesTitle": "खोल्या",
+      "servicesIntro": "खोलीबद्दल जी सार्वजनिक माहिती आहे तेवढीच. दर नाहीत.",
+      "galleryTitle": "नमुना फोटो",
+      "galleryIntro": "हॉटेल खोल्या आणि नाश्त्याच्या प्लेटचे मोफत परवाना असलेले स्टॉक फोटो. हे मंत्रा इनचे फोटो नाहीत.",
+      "reviewsTitle": "Google रेटिंग",
+      "reviewsIntro": "सार्वजनिक Google रेटिंग: 135 रिव्ह्यूंपैकी 4.9. स्वतंत्र रिव्ह्यू येथे दिले नाहीत.",
+      "locationTitle": "उबाळे नगर, वाघोली",
+      "locationNote": "गट नंबर 1347/4, पुणे नगर रोड, सुझुकी शोरूममागे, उबाळे नगर, वाघोली, पुणे 412207.",
+      "addressLines": ["गट नंबर 1347/4, पुणे नगर रोड", "सुझुकी शोरूममागे, उबाळे नगर, वाघोली, पुणे 412207"],
+      "directionsLabel": "दिशा दाखवा",
+      "mapTitle": "मंत्रा इन, वाघोलीचा नकाशा",
+      "formTitle": "व्हॉट्सअॅपवर थेट बुक करा",
+      "formIntro": "तारीख आणि किती जण ते पाठवा. Web3Forms की जोडेपर्यंत हा पूर्वावलोकन संदेश पाठवत नाही.",
+      "formDateLabel": "तारीख",
+      "formGuestsLabel": "किती जण",
+      "footerBlurb": "उबाळे नगर, वाघोली, पुणे येथील हॉटेल.",
+      "whatsappMessage": "नमस्कार मंत्रा इन, मला खोली बुक करायची आहे."
+    },
+    "hi": {
+      "name": "मंत्रा इन",
+      "tagline": "वाघोली, पुणे का होटल",
+      "eyebrow": "वाघोली · पुणे",
+      "heroTitle": "वाघोली में एसी कमरे।",
+      "heroSubtitle": "मुफ़्त वाई-फाई और पार्किंग। सशुल्क नाश्ता। लॉन्ड्री और रूम सर्विस। पालतू जानवरों और बच्चों के लिए।",
+      "ctaPrimary": "सीधे बुक करें",
+      "ctaSecondary": "व्हाट्सऐप",
+      "aboutTitle": "जो दर्ज है",
+      "aboutParagraphs": [
+        "मंत्रा इन गट नंबर 1347/4, पुणे नगर रोड, सुजुकी शोरूम के पीछे, उबाले नगर, वाघोली, पुणे में एक होटल है।",
+        "ठहराव के लिए जो दर्ज है: एसी कमरे, मुफ़्त वाई-फाई, मुफ़्त पार्किंग, सशुल्क नाश्ता, लॉन्ड्री, रूम सर्विस, और पालतू जानवर व बच्चों के लिए खुला होटल।"
+      ],
+      "servicesTitle": "कमरे",
+      "servicesIntro": "कमरे के बारे में जो सार्वजनिक तथ्य है, बस वही। दरें नहीं।",
+      "galleryTitle": "नमूना तस्वीरें",
+      "galleryIntro": "होटल कमरों और नाश्ते की प्लेट की मुफ़्त लाइसेंस वाली स्टॉक तस्वीरें। ये मंत्रा इन की तस्वीरें नहीं हैं।",
+      "reviewsTitle": "Google रेटिंग",
+      "reviewsIntro": "सार्वजनिक Google रेटिंग: 135 रिव्यू में से 4.9। अलग-अलग रिव्यू यहाँ नहीं दिए गए।",
+      "locationTitle": "उबाले नगर, वाघोली",
+      "locationNote": "गट नंबर 1347/4, पुणे नगर रोड, सुजुकी शोरूम के पीछे, उबाले नगर, वाघोली, पुणे 412207।",
+      "addressLines": ["गट नंबर 1347/4, पुणे नगर रोड", "सुजुकी शोरूम के पीछे, उबाले नगर, वाघोली, पुणे 412207"],
+      "directionsLabel": "रास्ता देखें",
+      "mapTitle": "मंत्रा इन, वाघोली का नक्शा",
+      "formTitle": "व्हाट्सऐप पर सीधे बुक करें",
+      "formIntro": "तारीख और कितने लोग, भेजें। Web3Forms की जुड़ने तक यह प्रिव्यू संदेश नहीं भेजता।",
+      "formDateLabel": "तारीख",
+      "formGuestsLabel": "कितने लोग",
+      "footerBlurb": "उबाले नगर, वाघोली, पुणे का होटल।",
+      "whatsappMessage": "नमस्ते मंत्रा इन, मुझे कमरा बुक करना है।"
+    }
+  }
+}

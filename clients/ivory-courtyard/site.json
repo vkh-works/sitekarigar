@@ -1,0 +1,266 @@
+{
+  "slug": "ivory-courtyard",
+  "type": "banquet",
+  "demo": true,
+  "url": "https://ivory-courtyard.example.com",
+  "monogram": "IC",
+  "shortName": { "en": "Ivory Courtyard", "mr": "आयव्हरी कोर्टयार्ड", "hi": "आइवरी कोर्टयार्ड" },
+  "form": { "provider": "web3forms", "accessKey": "DEMO" },
+  "contact": {
+    "phoneE164": "+919845022110",
+    "phoneDisplay": "+91 98450 22110",
+    "whatsapp": "919845022110",
+    "email": "dates@ivorycourtyard.example",
+    "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=18.5818,73.9784",
+    "reviewsUrl": "https://www.google.com/maps/search/?api=1&query=Wagholi+Pune",
+    "address": {
+      "street": "Gat No. 214, Bakori Road",
+      "locality": "Wagholi",
+      "city": "Pune",
+      "region": "Maharashtra",
+      "postalCode": "412207",
+      "country": "IN",
+      "lat": 18.5818,
+      "lng": 73.9784
+    }
+  },
+  "seo": {
+    "title": {
+      "en": "Ivory Courtyard Banquets · Wedding lawn in Wagholi, Pune",
+      "mr": "आयव्हरी कोर्टयार्ड · वाघोली, पुणे येथील लग्न लॉन",
+      "hi": "आइवरी कोर्टयार्ड · वाघोली, पुणे का वेडिंग लॉन"
+    },
+    "description": "Fictional demo. A Wagholi lawn and banquet for weddings and receptions, with room for 1,200 guests and in-house catering."
+  },
+  "schema": { "type": "EventVenue", "priceRange": "₹₹₹", "maximumAttendeeCapacity": 1200 },
+  "images": {
+    "hero": {
+      "file": "hero.jpg",
+      "en": "A glass pavilion set for a wedding dinner, with hanging flowers.",
+      "mr": "लग्नाच्या जेवणासाठी सजवलेला काचेचा मंडप, लटकत्या फुलांसह.",
+      "hi": "शादी के खाने के लिए सजा काँच का मंडप, लटकते फूलों के साथ।"
+    },
+    "about": {
+      "file": "about.jpg",
+      "en": "A banquet hall with round tables and chandeliers.",
+      "mr": "गोल टेबल आणि झुंबर असलेला बँक्वेट हॉल.",
+      "hi": "गोल मेज़ और झूमर वाला बैंक्वेट हॉल।"
+    },
+    "break": {
+      "file": "break.jpg",
+      "en": "A couple at golden hour, holding a bouquet.",
+      "mr": "संध्याकाळच्या प्रकाशात पुष्पगुच्छ धरलेले जोडपे.",
+      "hi": "सुनहरी रोशनी में गुलदस्ता थामे एक जोड़ा।"
+    },
+    "gallery": [
+      { "file": "g1.jpg", "en": "A reception bar dressed with white flowers.", "mr": "पांढऱ्या फुलांनी सजवलेला रिसेप्शन बार.", "hi": "सफेद फूलों से सजा रिसेप्शन बार।" },
+      { "file": "g2.jpg", "en": "Guests throwing petals on a lawn.", "mr": "लॉनवर पाहुणे पाकळ्या उधळताना.", "hi": "लॉन पर मेहमान पंखुड़ियाँ उछालते हुए।" },
+      { "file": "g3.jpg", "en": "Two gold wedding rings.", "mr": "दोन सोन्याच्या अंगठ्या.", "hi": "दो सोने की अंगूठियाँ।" },
+      { "file": "g4.jpg", "en": "Hands over a peach rose bouquet.", "mr": "पीच गुलाबाच्या पुष्पगुच्छावर हात.", "hi": "आड़ू रंग के गुलाब के गुलदस्ते पर हाथ।" },
+      { "file": "g5.jpg", "en": "A bright hall set with round dinner tables.", "mr": "गोल जेवणाच्या टेबलांनी सजवलेला उज्ज्वल हॉल.", "hi": "गोल डिनर मेज़ों से सजा उजला हॉल।" }
+    ]
+  },
+  "photoCredits": [
+    { "author": "Iqbal Farooz", "source": "Pexels", "sourceUrl": "https://www.pexels.com/photo/men-preparing-the-banquet-hall-27078975/", "label": "Glass pavilion" },
+    { "author": "Unsplash contributor", "source": "Unsplash", "sourceUrl": "https://images.unsplash.com/photo-1519167758481-83f550bb49b3", "label": "Banquet hall" },
+    { "author": "Jeremy Wong", "source": "Unsplash", "sourceUrl": "https://images.unsplash.com/photo-1519741497674-611481863552", "label": "Couple at golden hour" },
+    { "author": "Matheus Bertelli", "source": "Pexels", "sourceUrl": "https://www.pexels.com/photo/decor-of-banquet-hall-17315478/", "label": "Flower bar" },
+    { "author": "Unsplash contributor", "source": "Unsplash", "sourceUrl": "https://images.unsplash.com/photo-1583939003579-730e3918a45a", "label": "Petals on the lawn" },
+    { "author": "Unsplash contributor", "source": "Unsplash", "sourceUrl": "https://images.unsplash.com/photo-1606800052052-a08af7148866", "label": "Wedding rings" },
+    { "author": "Unsplash contributor", "source": "Unsplash", "sourceUrl": "https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6", "label": "Bouquet" },
+    { "author": "Matheus Bertelli", "source": "Pexels", "sourceUrl": "https://www.pexels.com/photo/tables-at-banquet-hall-17206146/", "label": "Dinner tables" }
+  ],
+  "facts": [
+    { "value": "1,200", "en": "seated guests", "mr": "बसलेले पाहुणे", "hi": "बैठे मेहमान" },
+    { "value": "2", "en": "lawns", "mr": "लॉन", "hi": "लॉन" },
+    { "value": "200", "en": "cars in the yard", "mr": "गाड्यांची जागा", "hi": "गाड़ियों की जगह" }
+  ],
+  "points": [
+    {
+      "en": { "title": "Two lawns, one hall", "text": "The east lawn takes the mandap. The west lawn takes dinner. The hall is there for heat and sudden rain." },
+      "mr": { "title": "दोन लॉन, एक हॉल", "text": "पूर्वेकडे मांडव. पश्चिमेकडे जेवण. ऊन आणि अचानकच्या पावसासाठी हॉल आहे." },
+      "hi": { "title": "दो लॉन, एक हॉल", "text": "पूर्व में मंडप। पश्चिम में खाना। धूप और अचानक बारिश के लिए हॉल है।" }
+    },
+    {
+      "en": { "title": "The muhurat can start on time", "text": "Bridal rooms, a covered path, and a team that has heard the word delay before." },
+      "mr": { "title": "मुहूर्त वेळेवर", "text": "तयार होण्याची खोली, झाकलेला रस्ता, आणि उशीर ऐकून थकलेली टीम." },
+      "hi": { "title": "मुहूर्त समय पर", "text": "तैयारी का कमरा, ढका रास्ता, और देरी सुनकर थकी हुई टीम।" }
+    },
+    {
+      "en": { "title": "The plate is written down first", "text": "Generator, valet, and basic décor sit inside the quote. No new charge at the end." },
+      "mr": { "title": "ताट आधी स्पष्ट", "text": "जनरेटर, व्हॅलेट आणि साधी सजावट कोटच्या आत. शेवटी नवा खर्च नाही." },
+      "hi": { "title": "थाली पहले साफ़", "text": "जनरेटर, वैलेट और सादा डेकोर कोट में। अंत में नया खर्च नहीं।" }
+    }
+  ],
+  "categories": [
+    {
+      "en": { "title": "Weddings" },
+      "mr": { "title": "लग्न" },
+      "hi": { "title": "शादियाँ" },
+      "items": [
+        {
+          "en": { "name": "Signature wedding", "detail": "Mandap on the lawn, seated dinner, valet, and bridal rooms.", "price": "₹1,450", "unit": "per plate · min. 400" },
+          "mr": { "name": "सिग्नेचर लग्न", "detail": "लॉनवर मांडव, बसून जेवण, व्हॅलेट आणि नवरीची खोली.", "price": "₹1,450", "unit": "प्रति ताट · किमान 400" },
+          "hi": { "name": "सिग्नेचर शादी", "detail": "लॉन पर मंडप, बैठकर खाना, वैलेट और दुल्हन का कमरा।", "price": "₹1,450", "unit": "प्रति थाली · न्यूनतम 400" }
+        },
+        {
+          "en": { "name": "Grand wedding", "detail": "Heavier décor, live counters, and the hall on standby for rain.", "price": "₹1,950", "unit": "per plate · min. 500" },
+          "mr": { "name": "ग्रँड लग्न", "detail": "जास्त सजावट, लाइव्ह काउंटर, आणि पावसासाठी हॉल तयार.", "price": "₹1,950", "unit": "प्रति ताट · किमान 500" },
+          "hi": { "name": "ग्रैंड शादी", "detail": "ज़्यादा सजावट, लाइव काउंटर, और बारिश के लिए हॉल तैयार।", "price": "₹1,950", "unit": "प्रति थाली · न्यूनतम 500" }
+        },
+        {
+          "en": { "name": "Engagement", "detail": "An evening setup, two live counters, and a smaller stage.", "price": "₹1,25,000", "unit": "package · up to 250" },
+          "mr": { "name": "साखरपुडा", "detail": "संध्याकाळचा सेटअप, दोन लाइव्ह काउंटर, लहान स्टेज.", "price": "₹1,25,000", "unit": "पॅकेज · 250 पर्यंत" },
+          "hi": { "name": "सगाई", "detail": "शाम का सेटअप, दो लाइव काउंटर, छोटा स्टेज।", "price": "₹1,25,000", "unit": "पैकेज · 250 तक" }
+        }
+      ]
+    },
+    {
+      "en": { "title": "Family rites" },
+      "mr": { "title": "घरगुती विधी" },
+      "hi": { "title": "पारिवारिक संस्कार" },
+      "items": [
+        {
+          "en": { "name": "Naming ceremony", "detail": "A morning rite and a seated lunch.", "price": "₹780", "unit": "per plate · min. 150" },
+          "mr": { "name": "बारसे", "detail": "सकाळचा विधी आणि बसून जेवण.", "price": "₹780", "unit": "प्रति ताट · किमान 150" },
+          "hi": { "name": "नामकरण", "detail": "सुबह का संस्कार और बैठकर दोपहर का खाना।", "price": "₹780", "unit": "प्रति थाली · न्यूनतम 150" }
+        },
+        {
+          "en": { "name": "Thread ceremony", "detail": "A simple mandap and lunch.", "price": "₹880", "unit": "per plate · min. 200" },
+          "mr": { "name": "मुंज", "detail": "साधा मांडव आणि जेवण.", "price": "₹880", "unit": "प्रति ताट · किमान 200" },
+          "hi": { "name": "जनेऊ", "detail": "सादा मंडप और खाना।", "price": "₹880", "unit": "प्रति थाली · न्यूनतम 200" }
+        }
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "stars": 5,
+      "en": { "quote": "We sat 900 people and the east lawn still had room for the pheras. The vegetarian main did not run out.", "author": "Neha Kulkarni", "meta": "Wedding · sample quote" },
+      "mr": { "quote": "नऊशे लोक बसले आणि पूर्वेकडील लॉनवर फेर्यांना जागा राहिली. शाकाहारी मुख्य पदार्थ संपला नाही.", "author": "नेहा कुलकर्णी", "meta": "लग्न · नमुना वाक्य" },
+      "hi": { "quote": "नौ सौ लोग बैठे और पूर्व के लॉन पर फेरों के लिए जगह बची। शाकाहारी मुख्य व्यंजन खत्म नहीं हुआ।", "author": "नेहा कुलकर्णी", "meta": "शादी · नमूना वाक्य" }
+    },
+    {
+      "stars": 5,
+      "en": { "quote": "The generator was already in the quote. The bill matched it.", "author": "Smita and Rohan Deshpande", "meta": "Reception · sample quote" },
+      "mr": { "quote": "जनरेटर आधीच कोटमध्ये होता. बिल त्याच्याशी जुळले.", "author": "स्मिता आणि रोहन देशपांडे", "meta": "रिसेप्शन · नमुना वाक्य" },
+      "hi": { "quote": "जनरेटर पहले से कोट में था। बिल उसी से मिला।", "author": "स्मिता और रोहन देशपांडे", "meta": "रिसेप्शन · नमूना वाक्य" }
+    },
+    {
+      "stars": 5,
+      "en": { "quote": "The mandap was dressed before the purohit arrived. My parents cared about that.", "author": "Imran Shaikh", "meta": "Nikah and reception · sample quote" },
+      "mr": { "quote": "पुरोहित येण्याआधी मांडव तयार होता. आई-वडिलांना हे महत्त्वाचे होते.", "author": "इम्रान शेख", "meta": "निकाह आणि रिसेप्शन · नमुना वाक्य" },
+      "hi": { "quote": "पुरोहित के आने से पहले मंडप तैयार था। माता-पिता को यही मायने रखता था।", "author": "इमरान शेख", "meta": "निकाह और रिसेप्शन · नमूना वाक्य" }
+    }
+  ],
+  "hours": [
+    { "day": "monday", "shifts": [{ "open": "10:00", "close": "19:30" }] },
+    { "day": "tuesday", "shifts": [{ "open": "10:00", "close": "19:30" }] },
+    { "day": "wednesday", "shifts": [{ "open": "10:00", "close": "19:30" }] },
+    { "day": "thursday", "shifts": [{ "open": "10:00", "close": "19:30" }] },
+    { "day": "friday", "shifts": [{ "open": "10:00", "close": "19:30" }] },
+    { "day": "saturday", "shifts": [{ "open": "10:00", "close": "19:30" }] },
+    { "day": "sunday", "shifts": [{ "open": "10:00", "close": "19:30" }] }
+  ],
+  "i18n": {
+    "en": {
+      "name": "Ivory Courtyard Banquets",
+      "tagline": "A Wagholi lawn for the big day",
+      "eyebrow": "Wagholi · Pune",
+      "heroTitle": "A courtyard built for the big day.",
+      "heroSubtitle": "Weddings, receptions, and family rites on Bakori Road. Two lawns, an air-conditioned hall, and a kitchen that can serve twelve hundred.",
+      "ctaPrimary": "Check a date",
+      "ctaSecondary": "WhatsApp",
+      "aboutTitle": "Room for the pheras, and for everyone your parents invited.",
+      "aboutParagraphs": [
+        "Ivory Courtyard is a fictional wedding lawn in Wagholi, on the east Pune side toward Hadapsar and Kharadi. Families book it when a hotel ballroom will not hold the list, and they still want the mandap under open sky.",
+        "The kitchen is in-house. Décor, bridal rooms, and backup power sit on the same grounds."
+      ],
+      "servicesTitle": "Celebrations",
+      "servicesIntro": "Starting prices for this sample 2026 season. A real client site would use the venue's own menu.",
+      "galleryTitle": "The grounds",
+      "galleryIntro": "Sample photographs of lawns and halls. They are not shots of a real Wagholi venue.",
+      "reviewsTitle": "What hosts say",
+      "reviewsIntro": "Sample sentences for this fictional demo. A live site would show the client's real Google reviews.",
+      "hoursTitle": "Enquiry desk",
+      "hoursNote": "Event hours follow the booking. These are the hours a person answers the phone, in IST.",
+      "locationTitle": "Find the gate",
+      "locationNote": "Gat No. 214, Bakori Road. Valet starts at the white arch. From Kharadi it is about twenty minutes without the evening jam.",
+      "addressLines": ["Gat No. 214, Bakori Road", "Wagholi, Pune 412207"],
+      "directionsLabel": "Get directions",
+      "mapTitle": "Map of Ivory Courtyard, Wagholi",
+      "formTitle": "Ask if your date is free",
+      "formIntro": "Tell us the day, the rite, and a rough guest count. This demo does not send the note until a form key is added.",
+      "formDateLabel": "Event date",
+      "formGuestsLabel": "Guest count",
+      "footerBlurb": "Fictional lawn and banquet in Wagholi, Pune.",
+      "whatsappMessage": "Hello Ivory Courtyard, I want to check a date for a celebration."
+    },
+    "mr": {
+      "name": "आयव्हरी कोर्टयार्ड बँक्वेट",
+      "tagline": "मोठ्या दिवसासाठी वाघोलीतील लॉन",
+      "eyebrow": "वाघोली · पुणे",
+      "heroTitle": "मोठ्या दिवसासाठी बांधलेला अंगण.",
+      "heroSubtitle": "बकोरी रोडवर लग्न, रिसेप्शन आणि घरगुती विधी. दोन लॉन, एअर-कंडिशन हॉल, आणि बाराशे पाहुण्यांना जेवण देणारे स्वयंपाकघर.",
+      "ctaPrimary": "तारीख विचारा",
+      "ctaSecondary": "व्हॉट्सअॅप",
+      "aboutTitle": "फेरे, आणि आई-वडिलांनी बोलावलेले सगळे.",
+      "aboutParagraphs": [
+        "आयव्हरी कोर्टयार्ड हे काल्पनिक लग्न लॉन आहे, वाघोलीत, पुण्याच्या पूर्वेकडे हडपसर आणि खराडीच्या बाजूला. हॉटेलच्या हॉलमध्ये यादी मावत नसेल आणि मांडव उघड्या आकाशाखाली हवा असेल, तेव्हा कुटुंबे इथे येतात.",
+        "स्वयंपाकघर आमचे आहे. सजावट, नवरीची खोली आणि बॅकअप वीज त्याच आवारात आहे."
+      ],
+      "servicesTitle": "सोहळे",
+      "servicesIntro": "या नमुना 2026 हंगामाच्या सुरुवातीच्या किंमती. खरी साइट ठिकाणाचे स्वतःचे मेनू वापरेल.",
+      "galleryTitle": "आवार",
+      "galleryIntro": "लॉन आणि हॉलचे नमुना फोटो. हे खऱ्या वाघोलीतील ठिकाणाचे फोटो नाहीत.",
+      "reviewsTitle": "यजमान काय म्हणतात",
+      "reviewsIntro": "या काल्पनिक डेमोसाठी नमुना वाक्ये. थेट साइटवर क्लायंटचे खरे Google रिव्ह्यू येतील.",
+      "hoursTitle": "चौकशी डेस्क",
+      "hoursNote": "कार्यक्रमाची वेळ बुकिंगनुसार. खालील वेळेत फोन उचलणारा माणूस असतो. वेळा IST.",
+      "locationTitle": "गेट कुठे आहे",
+      "locationNote": "गट नंबर 214, बकोरी रोड. व्हॅलेट पांढऱ्या कमानीपासून सुरू होतो. खराडीहून संध्याकाळच्या गर्दीशिवाय साधारण वीस मिनिटे.",
+      "addressLines": ["गट नंबर 214, बकोरी रोड", "वाघोली, पुणे 412207"],
+      "directionsLabel": "दिशा दाखवा",
+      "mapTitle": "आयव्हरी कोर्टयार्ड, वाघोलीचा नकाशा",
+      "formTitle": "तारीख मोकळी आहे का",
+      "formIntro": "दिवस, विधी आणि अंदाजे पाहुणे सांगा. फॉर्म की जोडेपर्यंत हा डेमो संदेश पाठवत नाही.",
+      "formDateLabel": "कार्यक्रमाची तारीख",
+      "formGuestsLabel": "पाहुणे",
+      "footerBlurb": "वाघोली, पुणे येथील काल्पनिक लॉन आणि बँक्वेट.",
+      "whatsappMessage": "नमस्कार Ivory Courtyard, मला एका सोहळ्यासाठी तारीख तपासायची आहे."
+    },
+    "hi": {
+      "name": "आइवरी कोर्टयार्ड बैंक्वेट",
+      "tagline": "बड़े दिन के लिए वाघोली का लॉन",
+      "eyebrow": "वाघोली · पुणे",
+      "heroTitle": "बड़े दिन के लिए बना आँगन।",
+      "heroSubtitle": "बाकोरी रोड पर शादी, रिसेप्शन और पारिवारिक संस्कार। दो लॉन, एअर-कंडीशन्ड हॉल, और ऐसा रसोईघर जो बारह सौ मेहमानों को परोसे।",
+      "ctaPrimary": "तारीख पूछें",
+      "ctaSecondary": "व्हाट्सऐप",
+      "aboutTitle": "फेरों के लिए जगह, और माता-पिता के बुलाए हर मेहमान के लिए।",
+      "aboutParagraphs": [
+        "आइवरी कोर्टयार्ड वाघोली में एक काल्पनिक वेडिंग लॉन है, पुणे के पूर्व में, हडपसर और खराड़ी की तरफ़। जब होटल का हॉल लिस्ट नहीं सँभालता और मंडप खुले आसमान के नीचे चाहिए, परिवार यहाँ आते हैं।",
+        "रसोई अपनी है। सजावट, दुल्हन का कमरा और बैकअप बिजली उसी परिसर में हैं।"
+      ],
+      "servicesTitle": "जश्न",
+      "servicesIntro": "इस नमूना 2026 सीज़न की शुरुआती कीमतें। असली साइट जगह का अपना मेनू लगाएगी।",
+      "galleryTitle": "मैदान",
+      "galleryIntro": "लॉन और हॉल की नमूना तस्वीरें। ये वाघोली की किसी असली जगह की नहीं हैं।",
+      "reviewsTitle": "मेज़बान क्या कहते हैं",
+      "reviewsIntro": "इस काल्पनिक डेमो के लिए नमूना वाक्य। लाइव साइट पर क्लाइंट के असली Google रिव्यू होंगे।",
+      "hoursTitle": "पूछताछ डेस्क",
+      "hoursNote": "कार्यक्रम का समय बुकिंग पर। नीचे दिए समय पर फ़ोन कोई उठाता है। समय IST।",
+      "locationTitle": "गेट कहाँ है",
+      "locationNote": "गट नंबर 214, बाकोरी रोड। वैलेट सफेद मेहराब से शुरू होता है। खराड़ी से शाम की भीड़ के बिना करीब बीस मिनट।",
+      "addressLines": ["गट नंबर 214, बाकोरी रोड", "वाघोली, पुणे 412207"],
+      "directionsLabel": "रास्ता देखें",
+      "mapTitle": "आइवरी कोर्टयार्ड, वाघोली का नक्शा",
+      "formTitle": "तारीख खाली है क्या",
+      "formIntro": "दिन, रस्म और मोटे मेहमान बताएँ। फ़ॉर्म की जुड़ने तक यह डेमो संदेश नहीं भेजता।",
+      "formDateLabel": "कार्यक्रम की तारीख",
+      "formGuestsLabel": "मेहमान",
+      "footerBlurb": "वाघोली, पुणे का काल्पनिक लॉन और बैंक्वेट।",
+      "whatsappMessage": "नमस्ते Ivory Courtyard, मुझे एक जश्न की तारीख देखनी है।"
+    }
+  }
+}

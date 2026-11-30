@@ -1,0 +1,34 @@
+{
+  "name": "sitekarigar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Data-driven static websites for small Pune businesses. One template, one folder per client.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/preview.mjs",
+    "new-client": "node scripts/new-client.mjs",
+    "check": "node scripts/validate.mjs",
+    "test": "node scripts/validate.mjs && node --test test/hours.test.mjs"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.6",
+    "@fontsource/bodoni-moda": "^5.3.0",
+    "@fontsource/cormorant-garamond": "^5.3.0",
+    "@fontsource/figtree": "^5.3.0",
+    "@fontsource/fraunces": "^5.3.0",
+    "@fontsource/mukta": "^5.3.0",
+    "@fontsource/newsreader": "^5.3.0",
+    "@fontsource/nunito-sans": "^5.3.0",
+    "@fontsource/outfit": "^5.3.0",
+    "@fontsource/source-sans-3": "^5.3.1",
+    "@fontsource/source-serif-4": "^5.3.1",
+    "@fontsource/tiro-devanagari-hindi": "^5.3.0",
+    "astro": "^5.18.2",
+    "sharp": "^0.35.6"
+  }
+}

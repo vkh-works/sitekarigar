@@ -1,0 +1,34 @@
+---
+import { getSite } from "../lib/client";
+import { sectionNav, ui } from "../i18n/ui";
+import Tri from "./Tri.astro";
+
+const site = getSite();
+const menu = sectionNav[site.type];
+const links = [
+  { href: "#about", en: ui.en.about, mr: ui.mr.about, hi: ui.hi.about },
+  { href: "#menu", en: menu.en, mr: menu.mr, hi: menu.hi },
+  { href: "#gallery", en: ui.en.photos, mr: ui.mr.photos, hi: ui.hi.photos },
+  { href: "#reviews", en: ui.en.reviews, mr: ui.mr.reviews, hi: ui.hi.reviews },
+  { href: "#visit", en: ui.en.visit, mr: ui.mr.visit, hi: ui.hi.visit },
+];
+---
+<header class="site-header">
+  <a class="brand" href="#top">
+    <span class="mark" aria-hidden="true">{site.monogram}</span>
+    <span class="brand-name"><Tri en={site.shortName.en} mr={site.shortName.mr} hi={site.shortName.hi} /></span>
+  </a>
+  <nav class="site-nav" aria-label="Sections">
+    {links.map((link) => (
+      <a href={link.href}><Tri en={link.en} mr={link.mr} hi={link.hi} /></a>
+    ))}
+  </nav>
+  <div class="tools">
+    <div class="lang" role="group" aria-label={ui.en.language}>
+      <button type="button" data-set-lang="en" aria-pressed="true" aria-label="English">EN</button>
+      <button type="button" data-set-lang="mr" aria-pressed="false" aria-label="मराठी">मरा</button>
+      <button type="button" data-set-lang="hi" aria-pressed="false" aria-label="हिन्दी">हिं</button>
+    </div>
+    <a class="btn btn-solid header-cta" href="#enquire"><Tri en={ui.en.enquire} mr={ui.mr.enquire} hi={ui.hi.enquire} /></a>
+  </div>
+</header>

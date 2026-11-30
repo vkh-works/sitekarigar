@@ -1,0 +1,47 @@
+---
+import { getSite } from "../lib/client";
+import Picture from "./Picture.astro";
+import Tri from "./Tri.astro";
+
+const site = getSite();
+const field = (key: "aboutTitle") => ({
+  en: site.i18n.en[key],
+  mr: site.i18n.mr[key],
+  hi: site.i18n.hi[key],
+});
+---
+<section class="section about" id="about">
+  <div class="wrap">
+    <p class="kicker" aria-hidden="true">01</p>
+    <div class="about-grid">
+      <div class="reveal">
+        <h2><Tri {...field("aboutTitle")} /></h2>
+        {site.i18n.en.aboutParagraphs.map((_, index) => (
+          <p>
+            <Tri
+              en={site.i18n.en.aboutParagraphs[index]}
+              mr={site.i18n.mr.aboutParagraphs[index]}
+              hi={site.i18n.hi.aboutParagraphs[index]}
+            />
+          </p>
+        ))}
+      </div>
+      <figure class="about-photo reveal">
+        <Picture img={site.media.about} />
+      </figure>
+    </div>
+    <ul class="points">
+      {site.points.map((point) => (
+        <li class="reveal">
+          <h3><Tri en={point.en.title} mr={point.mr.title} hi={point.hi.title} /></h3>
+          <p><Tri en={point.en.text} mr={point.mr.text} hi={point.hi.text} /></p>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>
+{site.media.break && (
+  <figure class="break">
+    <Picture img={site.media.break} />
+  </figure>
+)}

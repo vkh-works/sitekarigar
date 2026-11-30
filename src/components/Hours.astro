@@ -1,0 +1,43 @@
+---
+import { getSite } from "../lib/client";
+import { ui } from "../i18n/ui";
+import { formatClock, shiftsOf } from "../lib/hours.mjs";
+import Tri from "./Tri.astro";
+
+const site = getSite();
+const order = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"] as const;
+---
+<section class="section hours" id="hours">
+  <div class="wrap hours-grid">
+    <div class="reveal">
+      <p class="kicker" aria-hidden="true">05</p>
+      <h2><Tri en={site.i18n.en.hoursTitle} mr={site.i18n.mr.hoursTitle} hi={site.i18n.hi.hoursTitle} /></h2>
+      <p class="live-status" data-hours-status role="status">
+        <span class="t" lang="en" data-status-lang="en">{ui.en.ist}</span><span class="t" lang="mr" data-status-lang="mr">{ui.mr.ist}</span><span class="t" lang="hi" data-status-lang="hi">{ui.hi.ist}</span>
+      </p>
+      <p class="note"><Tri en={site.i18n.en.hoursNote} mr={site.i18n.mr.hoursNote} hi={site.i18n.hi.hoursNote} /></p>
+    </div>
+    <ol class="week">
+      {order.map((day) => {
+        const row = (site.hours ?? []).find((item) => item.day === day);
+        const shifts = shiftsOf(row || { day });
+        return (
+          <li data-day={day}>
+            <span class="dayname">
+              <Tri en={ui.en.days[day]} mr={ui.mr.days[day]} hi={ui.hi.days[day]} />
+            </span>
+            {shifts.length === 0 ? (
+              <span class="daytime"><Tri en={ui.en.closed} mr={ui.mr.closed} hi={ui.hi.closed} /></span>
+            ) : (
+              <span class="daytime">
+                {shifts.map((shift) => (
+                  <span class="shift">{formatClock(shift.open)} – {formatClock(shift.close)}</span>
+                ))}
+              </span>
+            )}
+          </li>
+        );
+      })}
+    </ol>
+  </div>
+</section>

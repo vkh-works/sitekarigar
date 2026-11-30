@@ -1,0 +1,30 @@
+---
+import { getSite } from "../lib/client";
+import Tri from "./Tri.astro";
+
+const site = getSite();
+const extras = site.extras;
+---
+{extras && (
+  <section class="section extras" id="more">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <p class="kicker" aria-hidden="true">08</p>
+        <h2><Tri en={extras.en.title} mr={extras.mr.title} hi={extras.hi.title} /></h2>
+        <p class="intro"><Tri en={extras.en.intro} mr={extras.mr.intro} hi={extras.hi.intro} /></p>
+      </header>
+      <ul class="points">
+        {extras.en.items.map((_, index) => (
+          <li class="reveal">
+            <h3>
+              <Tri en={extras.en.items[index].title} mr={extras.mr.items[index].title} hi={extras.hi.items[index].title} />
+            </h3>
+            <p>
+              <Tri en={extras.en.items[index].text} mr={extras.mr.items[index].text} hi={extras.hi.items[index].text} />
+            </p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+)}
